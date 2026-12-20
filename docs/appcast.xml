@@ -10,6 +10,26 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <language>en</language>
         <sparkle:bundleIdentifier>local.agentone.mac</sparkle:bundleIdentifier>
         <item>
+            <title>0.6.4</title>
+            <pubDate>Sun, 20 Dec 2026 14:46:46 -0400</pubDate>
+            <link>https://github.com/viraf-pro/agent-one-releases/releases/tag/v0.6.4</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>42</sparkle:version>
+            <sparkle:shortVersionString>0.6.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h2>AgentOne 0.6.4 Beta · Build 42</h2>
+<p>Check whether AgentOne is responding on your Mac when a client loses its connection.</p>
+<ul>
+<li><strong>Connect Agent → Test Local MCP</strong> checks AgentOne independently. If the test passes but your chat says “Transport closed”, cancel any unanswered test, reconnect in your client and choose <strong>Verify Connection</strong> again.</li>
+<li><strong>MCP Connections</strong> counts calls across recent connector periods and identifies paused replies.</li>
+<li>Starting with build 42, eligible connectors briefly wait for AgentOne to restart during updates.</li>
+</ul>
+<p>Finish active tasks, disconnect agents and turn off virtual computers before installing. Keep your current MCP settings.</p>
+]]></description>
+            <enclosure url="https://github.com/viraf-pro/agent-one-releases/releases/download/v0.6.4/AgentOne-0.6.4-arm64.zip" length="22299851" type="application/octet-stream" sparkle:edSignature="nqas7ktHTih5zBrDv4yG6reKRu6LcDGQ8b3quxM0oc1Tej0/q6n1J7vCP0xJHYHaXCMlLlg6TN1AaeGzqZ/3DQ=="/>
+        </item>
+        <item>
             <title>0.6.3</title>
             <pubDate>Sun, 20 Dec 2026 13:54:58 -0400</pubDate>
             <link>https://github.com/viraf-pro/agent-one-releases/releases/tag/v0.6.3</link>
@@ -141,6 +161,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: MlfYwUz8gh8qns5X/ric33A2UQLqduP3bG+32jUx+Edd4j9hbPMoH3PnWdYLMhC8jqOfojRoKS8wLbz26gRXBg==
-length: 11500
+edSignature: TaBtKrtUqoTK4KCDOYHp23BR61Fu6zHgJsR7HIm1exjnIiSduXaX13TBq7Crlh5BPF7L9sUTL71rBAC2JZ1ECQ==
+length: 13150
 -->
