@@ -10,6 +10,26 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <language>en</language>
         <sparkle:bundleIdentifier>local.agentone.mac</sparkle:bundleIdentifier>
         <item>
+            <title>0.6.2</title>
+            <pubDate>Sun, 20 Dec 2026 12:28:06 -0400</pubDate>
+            <link>https://github.com/viraf-pro/agent-one-releases/releases/tag/v0.6.2</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>40</sparkle:version>
+            <sparkle:shortVersionString>0.6.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h2>AgentOne 0.6.2 Beta · Build 40</h2>
+<p>When an update has to wait, AgentOne now tells you which connection needs attention.</p>
+<ul>
+<li>For an unanswered test, follow Connect Agent → the named client → Cancel Test.</li>
+<li>For an open connector, the alert names the client you verified and explains how to close the app or session. If several clients are involved, each gets its own instructions.</li>
+<li>A previous verification date alone won’t block installation.</li>
+</ul>
+<p>These messages appear once 0.6.2 is running. Finish tasks, disconnect active agents and turn off virtual computers before installing. Keep your existing MCP settings.</p>
+]]></description>
+            <enclosure url="https://github.com/viraf-pro/agent-one-releases/releases/download/v0.6.2/AgentOne-0.6.2-arm64.zip" length="22286932" type="application/octet-stream" sparkle:edSignature="SP+YeP7FezZAJ3uPkfhP2tac5oimW7S3T5fdI+t2M+5SeUxPD21MDNVZ83t6v2/YbrVe7fZDL8l7XJhh8SFVCw=="/>
+        </item>
+        <item>
             <title>0.6.1</title>
             <pubDate>Sun, 20 Dec 2026 12:08:08 -0400</pubDate>
             <link>https://github.com/viraf-pro/agent-one-releases/releases/tag/v0.6.1</link>
@@ -101,6 +121,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: jr2K6fBm8Wf6cevWsxzGiw7q907mhEojT7S0VISi01TmOujOqvOE7iAqbWF+N1FTHoxWVkzucaJuqQL324owBg==
-length: 8307
+edSignature: AXjvBQqP9SIs5hKvhvCyEfrecgy0Rpea6g9HS9VdL2bfhfHE7LK5uDPHqqRRlhxNIzszQ+QNDD3lv2B0RwKzCA==
+length: 9868
 -->
