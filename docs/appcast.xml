@@ -1,14 +1,37 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
---><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
-  <channel>
-    <title>AgentOne for Mac</title>
-    <link>https://github.com/viraf-pro/agent-one-releases/releases</link>
-    <description>Signed AgentOne updates for Apple Silicon Macs.</description>
-    <language>en</language>
-    <sparkle:bundleIdentifier>local.agentone.mac</sparkle:bundleIdentifier>
-  </channel>
-</rss><!-- sparkle-signatures:
-edSignature: JwRvfxzXBmyOIstIIKgoqh2gUoCb2sP2P1tlEevoyfC5QOU7yC82nJ7tkoe7rYoVlB40v1lhsLdkGolMscCdCQ==
-length: 703
+-->
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>AgentOne for Mac</title>
+        <link>https://github.com/viraf-pro/agent-one-releases/releases</link>
+        <description>Signed AgentOne updates for Apple Silicon Macs.</description>
+        <language>en</language>
+        <sparkle:bundleIdentifier>local.agentone.mac</sparkle:bundleIdentifier>
+        <item>
+            <title>0.5.4</title>
+            <pubDate>Sat, 19 Dec 2026 23:00:50 -0400</pubDate>
+            <link>https://github.com/viraf-pro/agent-one-releases/releases/tag/v0.5.4</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>33</sparkle:version>
+            <sparkle:shortVersionString>0.5.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h2>AgentOne 0.5.4 Beta</h2>
+<p>AgentOne can now check for updates from the app menu. You decide when to install.</p>
+<ul>
+<li>Choose daily checks or check manually. Switch between beta and stable updates in Software Update.</li>
+<li>Updates wait for active computers, pairing, template preparation and file exports to finish. If an update is postponed, finish your work and check again.</li>
+<li>Use the existing app location to keep your MCP configuration intact. Reconnect your agent client after updating.</li>
+</ul>
+<p>Requires Apple Silicon and macOS 26 or later. Use test data during the beta.</p>
+]]></description>
+            <enclosure url="https://github.com/viraf-pro/agent-one-releases/releases/download/v0.5.4/AgentOne-0.5.4-arm64.zip" length="20438721" type="application/octet-stream" sparkle:edSignature="mCx4otnK3PBLglr+FeCsvyvyHttTPe+zn6oNtn6ucYhwJoAczB//+1rhGfPaBAbD4cRkLs/9D7+xJH2fDDO8AQ=="/>
+        </item>
+    </channel>
+</rss>
+<!-- sparkle-signatures:
+edSignature: /Hf8QQMpcVWUWdGASKqpM6GPVu3LpndLcTWuEIM0sfkNILBcHoiqC4I4YgCJpPxdVUmmNQntABBxlsg5qpkBDA==
+length: 2231
 -->

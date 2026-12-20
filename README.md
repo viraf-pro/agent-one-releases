@@ -4,10 +4,18 @@ Give your AI agent an isolated Linux computer on your Mac. Watch it work, take c
 
 AgentOne is a personal project by [Viraf Sarkari](https://github.com/viraf-pro). This repository hosts release information and the signed update feed. The application source is private.
 
-## Getting AgentOne
+## AgentOne 0.5.4 Beta
 
-AgentOne is in private testing. There are currently no public downloads. When downloads are available, use the DMG attached to a [release](https://github.com/viraf-pro/agent-one-releases/releases). The automatically generated source archives contain only this distribution site's files.
+**[Download the DMG](https://github.com/viraf-pro/agent-one-releases/releases/download/v0.5.4/AgentOne-0.5.4-arm64.dmg)** · [Release notes, ZIP and checksums](https://github.com/viraf-pro/agent-one-releases/releases/tag/v0.5.4)
 
-AgentOne requires an Apple Silicon Mac running macOS 26 or later. Install in Applications before connecting an agent. When upgrading, finish active tasks and keep the app in its existing location so your agent can find it.
+Requires Apple Silicon and macOS 26 or later. The disk image and app are signed and notarized. HakoVM is included. Use trusted clients and test data during the beta.
+
+1. Open the DMG, drag AgentOne into Applications and launch the installed app.
+2. Open **Templates** and prepare **Alpine · Browser Mini**.
+3. Use **Connect Agent** (⌘K) to set up and verify your agent client.
+
+If you're upgrading from 0.5.3 or earlier, finish your tasks, turn off the computers and quit AgentOne. Replace the app in its existing location to preserve your MCP command. Reopen AgentOne and reconnect your client. Update both Macs separately if using a remote host.
+
+For future releases, choose **AgentOne → Check for Updates…**. The **Software Update** submenu lets you enable daily checks and choose stable or beta updates. GitHub's source archives contain only the release site files.
 
 [Update feed](https://viraf-pro.github.io/agent-one-releases/appcast.xml) · [Release information](https://viraf-pro.github.io/agent-one-releases/)
