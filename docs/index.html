@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>AgentOne for Mac · Beta 0.6.4 and changelog</title>
+<title>AgentOne for Mac · Beta 0.6.5 and changelog</title>
 <meta name="description" content="Download AgentOne for Apple Silicon Macs and see what changed in each public beta.">
 <style>
 :root{color-scheme:light dark;font:100%/1.55 system-ui;--ink:light-dark(#182620,#edf5f2);--accent:light-dark(#086652,#6ce2c6);--quiet:light-dark(#515f5b,#acbbb6);--line:light-dark(#d9e3df,#35443f)}
@@ -34,12 +34,12 @@ li+li{margin-top:.6rem}
 </head>
 <body>
 <main>
-<nav aria-label="Release information"><strong class="version">Beta 0.6.4 · Build 42</strong><a href="#changelog">Changelog ↓</a></nav>
+<nav aria-label="Release information"><strong class="version">Beta 0.6.5 · Build 43</strong><a href="#changelog">Changelog ↓</a></nav>
 <h1>AgentOne for Mac</h1>
 <p class="lead">Give your AI agent an isolated Linux computer on your Mac. Watch it work, take control when needed and keep its files in Saved Work.</p>
 <div class="actions">
-<a class="download" href="https://github.com/viraf-pro/agent-one-releases/releases/download/v0.6.4/AgentOne-0.6.4-arm64.dmg">Download the DMG</a>
-<a href="https://github.com/viraf-pro/agent-one-releases/releases/tag/v0.6.4">Release notes, ZIP and checksums</a>
+<a class="download" href="https://github.com/viraf-pro/agent-one-releases/releases/download/v0.6.5/AgentOne-0.6.5-arm64.dmg">Download the DMG</a>
+<a href="https://github.com/viraf-pro/agent-one-releases/releases/tag/v0.6.5">Release notes, ZIP and checksums</a>
 </div>
 <p class="meta">Apple Silicon · macOS 26 or later · Signed and notarized · HakoVM included</p>
 <p><strong>First install</strong> — Open the disk image, drag AgentOne to Applications and launch it from there. Open Templates to prepare a computer. Use trusted clients and test data during the beta.</p>
@@ -47,6 +47,12 @@ li+li{margin-top:.6rem}
 
 <section id="changelog" aria-labelledby="history">
 <h2 id="history">Changelog</h2>
+<article id="v0-6-5">
+<header><h3><a href="https://github.com/viraf-pro/agent-one-releases/releases/tag/v0.6.5">0.6.5</a> · More reliable MCP connections and startup</h3><span class="meta">Build 43 · <time datetime="2026-12-20">20 Dec 2026</time></span></header>
+<p>AgentOne keeps messages intact when a client sends them in pieces and stops queued requests if the reply connection closes. During updates, it waits briefly for the previous service to exit and verifies the replacement before retrying.</p>
+<p><strong>Test Local MCP</strong> results include the test time in UTC. <strong>MCP Connections</strong> shows how a connector ended when available and flags older records with missing pause information. If your client says “Transport closed” after a successful local check, reconnect in the client and verify again.</p>
+<p>Let the updater finish before reopening AgentOne. Gatekeeper stopped one forced mid-launch replacement in testing. See the <a href="https://github.com/viraf-pro/agent-one-releases/releases/tag/v0.6.5">beta test notes</a>.</p>
+</article>
 <article id="v0-6-4">
 <header><h3><a href="https://github.com/viraf-pro/agent-one-releases/releases/tag/v0.6.4">0.6.4</a> · Check your MCP connection</h3><span class="meta">Build 42 · <time datetime="2026-12-20">20 Dec 2026</time></span></header>
 <p>If a chat says “Transport closed”, open <strong>Connect Agent → Test Local MCP</strong>. This checks AgentOne on your Mac independently of the client. If it passes, cancel any unanswered test, reconnect in your client and choose <strong>Verify Connection</strong> with a fresh prompt. Keep your existing MCP settings.</p>

@@ -10,6 +10,26 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <language>en</language>
         <sparkle:bundleIdentifier>local.agentone.mac</sparkle:bundleIdentifier>
         <item>
+            <title>0.6.5</title>
+            <pubDate>Sun, 20 Dec 2026 15:11:48 -0400</pubDate>
+            <link>https://github.com/viraf-pro/agent-one-releases/releases/tag/v0.6.5</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>43</sparkle:version>
+            <sparkle:shortVersionString>0.6.5</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h2>AgentOne 0.6.5 Beta · Build 43</h2>
+<p>AgentOne now keeps split MCP messages intact, handles clients that read slowly and stops queued calls if the reply connection closes.</p>
+<ul>
+<li>Startup waits briefly for the previous app to exit and verifies the replacement before relaunching.</li>
+<li><strong>MCP Connections</strong> shows how a connection ended when available. Local test results include the test time in UTC.</li>
+<li>If you see “Transport closed”, choose <strong>Connect Agent → Test Local MCP</strong>. If it passes, reconnect in your client and verify again. Keep your existing MCP settings.</li>
+</ul>
+<p>Finish tasks, disconnect agents and turn off virtual computers before installing. Let the updater finish before reopening AgentOne. In one forced mid-launch replacement test, Gatekeeper stopped the test process.</p>
+]]></description>
+            <enclosure url="https://github.com/viraf-pro/agent-one-releases/releases/download/v0.6.5/AgentOne-0.6.5-arm64.zip" length="22305409" type="application/octet-stream" sparkle:edSignature="tvfCzhUSh8SeuQS3F4D6B4jV604czbj3Gv3SjF5ccagFsCf+qqOMbI9qIzQEKEEftJ7rUEhBaVEwZYdp5rUQDQ=="/>
+        </item>
+        <item>
             <title>0.6.4</title>
             <pubDate>Sun, 20 Dec 2026 14:46:46 -0400</pubDate>
             <link>https://github.com/viraf-pro/agent-one-releases/releases/tag/v0.6.4</link>
@@ -161,6 +181,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: TaBtKrtUqoTK4KCDOYHp23BR61Fu6zHgJsR7HIm1exjnIiSduXaX13TBq7Crlh5BPF7L9sUTL71rBAC2JZ1ECQ==
-length: 13150
+edSignature: g6SG9xd5/45hO08F+Kp38UoBJE20z/sZgqkFvedWoUZ3fyyvD3A1gXSt1j75Kh7eSFjhieziuxpNWfwh7wYbAA==
+length: 14895
 -->
