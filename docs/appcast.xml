@@ -10,6 +10,22 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <language>en</language>
         <sparkle:bundleIdentifier>local.agentone.mac</sparkle:bundleIdentifier>
         <item>
+            <title>0.5.5</title>
+            <pubDate>Sat, 19 Dec 2026 23:16:33 -0400</pubDate>
+            <link>https://github.com/viraf-pro/agent-one-releases/releases/tag/v0.5.5</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>34</sparkle:version>
+            <sparkle:shortVersionString>0.5.5</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h2>AgentOne 0.5.5 Beta · Build 34</h2>
+<p>This release tests the first in-app update from 0.5.4. Only the app version and build number have changed.</p>
+<p>Finish your tasks, disconnect active agents and shut down your virtual computers before installing.</p>
+<p>After relaunch, check that Software Update shows 0.5.5 (34). Confirm that Agent Access, your computers and Saved Work are unchanged. Reconnect your client using the same MCP command.</p>
+]]></description>
+            <enclosure url="https://github.com/viraf-pro/agent-one-releases/releases/download/v0.5.5/AgentOne-0.5.5-arm64.zip" length="20418170" type="application/octet-stream" sparkle:edSignature="EIEBWN+KwtT/V1I2UeQGlocrlz53Ug9V9VVv8iTf+Fv42zW+V7ItBUMfCMLLzXUG8QXddzjHNlQwLmoR2aOJCQ=="/>
+        </item>
+        <item>
             <title>0.5.4</title>
             <pubDate>Sat, 19 Dec 2026 23:00:50 -0400</pubDate>
             <link>https://github.com/viraf-pro/agent-one-releases/releases/tag/v0.5.4</link>
@@ -32,6 +48,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: /Hf8QQMpcVWUWdGASKqpM6GPVu3LpndLcTWuEIM0sfkNILBcHoiqC4I4YgCJpPxdVUmmNQntABBxlsg5qpkBDA==
-length: 2231
+edSignature: frxLqW9BkKosmFNTgP9FoJgghCtoW/A/tao4DT7HnjBUXvzl41uuBSkajOs7XHxGhZPc3EDujPDNXeIqLZWOCw==
+length: 3579
 -->

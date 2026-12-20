@@ -4,11 +4,15 @@ Give your AI agent an isolated Linux computer on your Mac. Watch it work, take c
 
 AgentOne is a personal project by [Viraf Sarkari](https://github.com/viraf-pro). This repository hosts release information and the signed update feed. The application source is private.
 
-## AgentOne 0.5.4 Beta
+## AgentOne 0.5.5 Beta
 
-**[Download the DMG](https://github.com/viraf-pro/agent-one-releases/releases/download/v0.5.4/AgentOne-0.5.4-arm64.dmg)** · [Release notes, ZIP and checksums](https://github.com/viraf-pro/agent-one-releases/releases/tag/v0.5.4)
+**[Download the DMG](https://github.com/viraf-pro/agent-one-releases/releases/download/v0.5.5/AgentOne-0.5.5-arm64.dmg)** · [Release notes, ZIP and checksums](https://github.com/viraf-pro/agent-one-releases/releases/tag/v0.5.5)
 
 Requires Apple Silicon and macOS 26 or later. The disk image and app are signed and notarized. HakoVM is included. Use trusted clients and test data during the beta.
+
+**On 0.5.4?** Choose **AgentOne → Check for Updates…** with **Include Beta Releases** selected. This beta tests in-app updates. After relaunch, check for version 0.5.5 (34), then verify your client and Saved Work.
+
+### First installation
 
 1. Open the DMG, drag AgentOne into Applications and launch the installed app.
 2. Open **Templates** and prepare **Alpine · Browser Mini**.
