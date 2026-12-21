@@ -10,6 +10,25 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <language>en</language>
         <sparkle:bundleIdentifier>local.agentone.mac</sparkle:bundleIdentifier>
         <item>
+            <title>0.6.8</title>
+            <pubDate>Sun, 20 Dec 2026 20:50:26 -0400</pubDate>
+            <link>https://github.com/viraf-pro/agent-one-releases/releases/tag/v0.6.8</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>46</sparkle:version>
+            <sparkle:shortVersionString>0.6.8</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h2>AgentOne 0.6.8 Beta · Build 46</h2>
+<p>If Codex reports “Transport closed” during verification, choose <strong>Transport Closed</strong> in <strong>Connect Agent → Codex</strong>. AgentOne stops that test and shows how to reconnect. Working connectors stay open.</p>
+<ul>
+<li>Verification counts down from five minutes. An unanswered test stops blocking updates when it expires.</li>
+<li>App permissions have been corrected for Macs with multiple user accounts.</li>
+</ul>
+<p>Finish tasks, disconnect active agents and turn off virtual computers before installing. Keep your existing MCP settings.</p>
+]]></description>
+            <enclosure url="https://github.com/viraf-pro/agent-one-releases/releases/download/v0.6.8/AgentOne-0.6.8-arm64.zip" length="22346510" type="application/octet-stream" sparkle:edSignature="mmJxUibGtcko2N49P/SPd0saJtFosXj3DdvsqKpfIYoamrzF9Bl+kHIQeltHlK/h3zzkJn5lRgFRfKZ3oDCyCw=="/>
+        </item>
+        <item>
             <title>0.6.7</title>
             <pubDate>Sun, 20 Dec 2026 20:23:08 -0400</pubDate>
             <link>https://github.com/viraf-pro/agent-one-releases/releases/tag/v0.6.7</link>
@@ -220,6 +239,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: etYlRCpg6O0Y9zTZBOhGqrUeijeT5Sd7pHeP2v7fg9H7jhM5734D3ZuBGjR5IB74bUiO+kVla0Cj+nxLR2UDDw==
-length: 18185
+edSignature: AbElDm9tUA8td7Czo1ncDPuNlnvMGEVduIghyYDx0YK3T6UFid4ELEvW5WM9RvZZA5nwrYqkm8Ot5t6a2n8UCA==
+length: 19694
 -->
