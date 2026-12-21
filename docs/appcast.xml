@@ -10,6 +10,25 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <language>en</language>
         <sparkle:bundleIdentifier>local.agentone.mac</sparkle:bundleIdentifier>
         <item>
+            <title>0.7.2</title>
+            <pubDate>Mon, 21 Dec 2026 15:06:15 -0400</pubDate>
+            <link>https://github.com/viraf-pro/agent-one-releases/releases/tag/v0.7.2</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>52</sparkle:version>
+            <sparkle:shortVersionString>0.7.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h2>AgentOne 0.7.2 Beta · Build 52</h2>
+<ul>
+<li>Open AgentOne again to bring back its existing window, even if you minimized, hid or closed it. Your Agent Access setting stays the same.</li>
+<li><strong>Connect Agent</strong> keeps a verified connection visible when it also detects an older connector. Check the affected chat before restarting your client.</li>
+<li>If a Codex chat disconnects, finish active work, reload MCP in Codex and choose <strong>Check Original Chat</strong> in AgentOne.</li>
+</ul>
+<p>Before updating, finish tasks, disconnect active agents and turn off virtual computers. Keep your existing MCP settings.</p>
+]]></description>
+            <enclosure url="https://github.com/viraf-pro/agent-one-releases/releases/download/v0.7.2/AgentOne-0.7.2-arm64.zip" length="22430134" type="application/octet-stream" sparkle:edSignature="VAmamNKIJztE/FiIhXn9TZyTzWcT1s5UYRgfiDT2rfe9dqr/QWG/N2OGlHRXYNoIupsi1amNQ6bVIEsLc89oDg=="/>
+        </item>
+        <item>
             <title>0.7.1</title>
             <pubDate>Mon, 21 Dec 2026 14:04:01 -0400</pubDate>
             <link>https://github.com/viraf-pro/agent-one-releases/releases/tag/v0.7.1</link>
@@ -335,6 +354,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: Bg7asPa06HswGlSM1oBOIdXkyGlHu0GIRyk5I1Xzd4bR0ZhSmCVRU/obuEea1i6wsCRT/0bQ8Xs6QUqpJtpfAA==
-length: 27313
+edSignature: SYeoEdNISC7NN+CbQs7HXKW7awNo813/Wv0pHicaHoJL/0p1yxSzKNibrZapCkiRRkDqD4iYmZBQ0Uhht701Ag==
+length: 28847
 -->
