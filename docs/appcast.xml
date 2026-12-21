@@ -10,6 +10,25 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <language>en</language>
         <sparkle:bundleIdentifier>local.agentone.mac</sparkle:bundleIdentifier>
         <item>
+            <title>0.7.4</title>
+            <pubDate>Mon, 21 Dec 2026 17:23:23 -0400</pubDate>
+            <link>https://github.com/viraf-pro/agent-one-releases/releases/tag/v0.7.4</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>54</sparkle:version>
+            <sparkle:shortVersionString>0.7.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h2>AgentOne 0.7.4 Beta · Build 54</h2>
+<ul>
+<li>When AgentOne opens, it combines overlapping requests to show the dashboard. Closing the window or switching apps cancels the pending focus request.</li>
+<li>If Codex reports “Transport closed” before you start a test, choose <strong>Connect Agent → Codex → Transport Closed</strong>. Finish active work, reload MCP in Codex or restart Codex, then choose <strong>Check Original Chat</strong>. Paste the new test into the affected conversation.</li>
+<li>Update diagnostics now distinguish an up-to-date app, an incompatible update, a cancellation and an interrupted update.</li>
+</ul>
+<p>Before updating, finish tasks, disconnect active agents and turn off virtual computers. Keep your existing MCP settings.</p>
+]]></description>
+            <enclosure url="https://github.com/viraf-pro/agent-one-releases/releases/download/v0.7.4/AgentOne-0.7.4-arm64.zip" length="22442741" type="application/octet-stream" sparkle:edSignature="4DeB9scqHnZscW6o+QBJSnxc0XVZviP/GQxIf65lZ2nvHwvPBe7hsCQwXBDWdaD+05RuFef8mi6ZmlF42wYyBg=="/>
+        </item>
+        <item>
             <title>0.7.3</title>
             <pubDate>Mon, 21 Dec 2026 16:12:43 -0400</pubDate>
             <link>https://github.com/viraf-pro/agent-one-releases/releases/tag/v0.7.3</link>
@@ -373,6 +392,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: +V2BSSoyntDacvgrIvcm/ioYrO73dfiwTTeHJkuWcelh+JUFti36x+5BfoxfkPSsQynEELcxPJRqHPUWYvDPAw==
-length: 30435
+edSignature: GZTOWw3rZRLnOfcytTYTLBf1a8lY7jiqzJb8fmFJ6tE0YjncbIRT9jI2ZasaSm9ufj5sIROyf6cqxJhkZn21Ag==
+length: 32101
 -->
