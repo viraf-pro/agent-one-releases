@@ -10,6 +10,25 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <language>en</language>
         <sparkle:bundleIdentifier>local.agentone.mac</sparkle:bundleIdentifier>
         <item>
+            <title>0.7.5</title>
+            <pubDate>Mon, 21 Dec 2026 18:02:39 -0400</pubDate>
+            <link>https://github.com/viraf-pro/agent-one-releases/releases/tag/v0.7.5</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>55</sparkle:version>
+            <sparkle:shortVersionString>0.7.5</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h2>AgentOne 0.7.5 Beta · Build 55</h2>
+<ul>
+<li>AgentOne groups closely spaced requests to reopen the dashboard. If you have no templates yet, setup guidance appears in the main window so a separate panel won’t take keyboard focus.</li>
+<li>If Codex verified a connection earlier but no verified connector is open, <strong>Connect Agent → Codex</strong> now highlights <strong>Check Original Chat</strong>. If the chat says “Transport closed”, finish active work, reload MCP in Codex or restart Codex, then paste a fresh test into that same chat.</li>
+<li>Update diagnostics show the installed and offered builds separately. Starting with updates from this version, local logs link the update to the next matching startup and show whether the dashboard received keyboard focus.</li>
+</ul>
+<p>Before updating, finish tasks, disconnect active agents and turn off virtual computers. Keep your existing MCP settings.</p>
+]]></description>
+            <enclosure url="https://github.com/viraf-pro/agent-one-releases/releases/download/v0.7.5/AgentOne-0.7.5-arm64.zip" length="22458691" type="application/octet-stream" sparkle:edSignature="uYfi3tizUFuBbiEUW5lyHvmktrkQJgLITqr2BmJNVj0NvKXHE/tejIjV8VEY6i4uxZNBiz6f2qYiKL9jutnaAg=="/>
+        </item>
+        <item>
             <title>0.7.4</title>
             <pubDate>Mon, 21 Dec 2026 17:23:23 -0400</pubDate>
             <link>https://github.com/viraf-pro/agent-one-releases/releases/tag/v0.7.4</link>
@@ -392,6 +411,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: GZTOWw3rZRLnOfcytTYTLBf1a8lY7jiqzJb8fmFJ6tE0YjncbIRT9jI2ZasaSm9ufj5sIROyf6cqxJhkZn21Ag==
-length: 32101
+edSignature: yzaR1crvj6wA9mY1EK9QzxX9pjGRqYoNMQ/JZ9RGh2ghDHq5GJew6/jG0Bof4TfFEVDQ1ccXUr6/PLJzMKm9BQ==
+length: 33924
 -->
