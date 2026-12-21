@@ -10,6 +10,26 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <language>en</language>
         <sparkle:bundleIdentifier>local.agentone.mac</sparkle:bundleIdentifier>
         <item>
+            <title>0.7.0</title>
+            <pubDate>Mon, 21 Dec 2026 12:29:11 -0400</pubDate>
+            <link>https://github.com/viraf-pro/agent-one-releases/releases/tag/v0.7.0</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>50</sparkle:version>
+            <sparkle:shortVersionString>0.7.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h2>AgentOne 0.7.0 Beta · Build 50</h2>
+<p>Give your agent a command-line computer with the tools you choose.</p>
+<ul>
+<li>In <strong>Templates → Import Image…</strong>, enter a trusted public Linux ARM64 image such as <code>python:3.13-alpine</code>. Give it a name and select it in <strong>New Computer</strong> when it’s ready.</li>
+<li>AgentOne checks the shell offline and pins the exact image version. New computers start offline by default. Save results in <code>/work</code>.</li>
+<li>Your agent can request an imported template through MCP. You review the image and approve access on your Mac.</li>
+</ul>
+<p>Finish work, disconnect active agents and turn off virtual computers before updating. Keep your existing MCP settings.</p>
+]]></description>
+            <enclosure url="https://github.com/viraf-pro/agent-one-releases/releases/download/v0.7.0/AgentOne-0.7.0-arm64.zip" length="22410335" type="application/octet-stream" sparkle:edSignature="EreR5Dmq8my/EMPe0WrNl2wZ0tbm1V7sRlRcu/ib8LiIP/Kr0xlZV+QJv+m+lOKdQ46Ol4GFJzPl8GGEN92DBQ=="/>
+        </item>
+        <item>
             <title>0.6.11</title>
             <pubDate>Mon, 21 Dec 2026 08:45:48 -0400</pubDate>
             <link>https://github.com/viraf-pro/agent-one-releases/releases/tag/v0.6.11</link>
@@ -296,6 +316,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: b/BpJWb1XQkEu5TSKptipj66m3W9JUYzXPsSgikiwGSKSZjDpBbV/mwzIBg0j4wAD9m53LtNTa/KejZCF3hKDQ==
-length: 24189
+edSignature: 1V9JDBKznrkh3vGWNeQzTKG1xmc/05LuWFvx4RBs0cWkcn1f3oewdl8lPNP0OGq3D0zgh/mU/nhr3SbC/b89DQ==
+length: 25832
 -->

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>AgentOne for Mac · Beta 0.6.11 and changelog</title>
+<title>AgentOne for Mac · Beta 0.7.0 and changelog</title>
 <meta name="description" content="Download AgentOne for Apple Silicon Macs and see what changed in each public beta.">
 <style>
 :root{color-scheme:light dark;font:100%/1.55 system-ui;--ink:light-dark(#182620,#edf5f2);--accent:light-dark(#086652,#6ce2c6);--quiet:light-dark(#515f5b,#acbbb6);--line:light-dark(#d9e3df,#35443f)}
@@ -34,12 +34,12 @@ li+li{margin-top:.6rem}
 </head>
 <body>
 <main>
-<nav aria-label="Release information"><strong class="version">Beta 0.6.11 · Build 49</strong><a href="#changelog">Changelog ↓</a></nav>
+<nav aria-label="Release information"><strong class="version">Beta 0.7.0 · Build 50</strong><a href="#changelog">Changelog ↓</a></nav>
 <h1>AgentOne for Mac</h1>
 <p class="lead">Give your AI agent an isolated Linux computer on your Mac. Watch it work, take control when needed and keep its files in Saved Work.</p>
 <div class="actions">
-<a class="download" href="https://github.com/viraf-pro/agent-one-releases/releases/download/v0.6.11/AgentOne-0.6.11-arm64.dmg">Download the DMG</a>
-<a href="https://github.com/viraf-pro/agent-one-releases/releases/tag/v0.6.11">Release notes, ZIP and checksums</a>
+<a class="download" href="https://github.com/viraf-pro/agent-one-releases/releases/download/v0.7.0/AgentOne-0.7.0-arm64.dmg">Download the DMG</a>
+<a href="https://github.com/viraf-pro/agent-one-releases/releases/tag/v0.7.0">Release notes, ZIP and checksums</a>
 </div>
 <p class="meta">Apple Silicon · macOS 26 or later · Signed and notarized · HakoVM included</p>
 <p><strong>First install</strong> — Open the disk image, drag AgentOne to Applications and launch it from there. Open Templates to prepare a computer. Use trusted clients and test data during the beta.</p>
@@ -47,6 +47,16 @@ li+li{margin-top:.6rem}
 
 <section id="changelog" aria-labelledby="history">
 <h2 id="history">Changelog</h2>
+<article id="v0-7-0">
+<header><h3><a href="https://github.com/viraf-pro/agent-one-releases/releases/tag/v0.7.0">0.7.0</a> · Bring your own Linux tools</h3><span class="meta">Build 50 · <time datetime="2026-12-21">21 Dec 2026</time></span></header>
+<p>Open <strong>Templates → Import Image…</strong> and enter a trusted public Linux ARM64 image such as <code>python:3.13-alpine</code>. Give it a name and choose it in <strong>New Computer</strong> once it’s ready.</p>
+<ul>
+<li>AgentOne checks the shell offline and saves the exact image version. Use the info button to copy its pinned reference.</li>
+<li>Agents can request imported templates through MCP. You review the image and approve access on your Mac.</li>
+<li>Imported computers run commands locally and start offline by default. Save results in <code>/work</code>. Removing an unused template keeps your work and the shared image cache.</li>
+</ul>
+<p>Choose an image with <code>/bin/sh</code> and <code>sleep</code>. AgentOne skips its default command. See the release notes for registry and disk limits.</p>
+</article>
 <article id="v0-6-11">
 <header><h3><a href="https://github.com/viraf-pro/agent-one-releases/releases/tag/v0.6.11">0.6.11</a> · See when it’s safe to update</h3><span class="meta">Build 49 · <time datetime="2026-12-21">21 Dec 2026</time></span></header>
 <p>Leave <strong>Update Postponed</strong> open while you finish work. The countdown and connection count refresh as tests expire and connectors close. Choose <strong>Check Again</strong> once the warning clears.</p>
