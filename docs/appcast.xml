@@ -10,6 +10,25 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <language>en</language>
         <sparkle:bundleIdentifier>local.agentone.mac</sparkle:bundleIdentifier>
         <item>
+            <title>0.7.1</title>
+            <pubDate>Mon, 21 Dec 2026 14:04:01 -0400</pubDate>
+            <link>https://github.com/viraf-pro/agent-one-releases/releases/tag/v0.7.1</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>51</sparkle:version>
+            <sparkle:shortVersionString>0.7.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h2>AgentOne 0.7.1 Beta · Build 51</h2>
+<ul>
+<li>Opening the same installation twice now returns you to the running app without a second alert. A separate copy still shows a warning.</li>
+<li>If a registry limits requests, Templates shows which registry and which download step returned HTTP 429. Wait before choosing <strong>Retry Import</strong>.</li>
+<li>Retrying <strong>Prepare</strong> keeps the exact image version you previously saved.</li>
+</ul>
+<p>Finish tasks, disconnect active agents and turn off virtual computers before installing. Keep your existing MCP settings.</p>
+]]></description>
+            <enclosure url="https://github.com/viraf-pro/agent-one-releases/releases/download/v0.7.1/AgentOne-0.7.1-arm64.zip" length="22420693" type="application/octet-stream" sparkle:edSignature="1C41xDP1n/ONjTWd0/KD3tgeK1Lnkb7q/FwLSXDox9AZN7d+gnjexx7RXGDivmHFuuTLm40da4J8QQAUowAPDA=="/>
+        </item>
+        <item>
             <title>0.7.0</title>
             <pubDate>Mon, 21 Dec 2026 12:29:11 -0400</pubDate>
             <link>https://github.com/viraf-pro/agent-one-releases/releases/tag/v0.7.0</link>
@@ -316,6 +335,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: 1V9JDBKznrkh3vGWNeQzTKG1xmc/05LuWFvx4RBs0cWkcn1f3oewdl8lPNP0OGq3D0zgh/mU/nhr3SbC/b89DQ==
-length: 25832
+edSignature: Bg7asPa06HswGlSM1oBOIdXkyGlHu0GIRyk5I1Xzd4bR0ZhSmCVRU/obuEea1i6wsCRT/0bQ8Xs6QUqpJtpfAA==
+length: 27313
 -->

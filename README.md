@@ -4,15 +4,15 @@ Give your AI agent an isolated Linux computer on your Mac. Watch it work, take c
 
 AgentOne is a personal project by [Viraf Sarkari](https://github.com/viraf-pro). This repository hosts release information and the signed update feed. The application source is private.
 
-## AgentOne 0.7.0 Beta
+## AgentOne 0.7.1 Beta
 
-**[Download the DMG](https://github.com/viraf-pro/agent-one-releases/releases/download/v0.7.0/AgentOne-0.7.0-arm64.dmg)** · [Release notes, ZIP and checksums](https://github.com/viraf-pro/agent-one-releases/releases/tag/v0.7.0)
+**[Download the DMG](https://github.com/viraf-pro/agent-one-releases/releases/download/v0.7.1/AgentOne-0.7.1-arm64.dmg)** · [Release notes, ZIP and checksums](https://github.com/viraf-pro/agent-one-releases/releases/tag/v0.7.1)
 
 Requires Apple Silicon and macOS 26 or later. The disk image and app are signed and notarized. HakoVM is included. Use trusted clients and test data during the beta.
 
-**Updating from 0.5.4 through 0.6.11?** Finish tasks, turn off virtual computers and disconnect active agents. Choose **AgentOne → Check for Updates…** with **Include Beta Releases** selected. After relaunch, check for 0.7.0 (50). Keep your existing MCP settings.
+**Updating from 0.5.4 through 0.7.0?** Finish tasks, turn off virtual computers and disconnect active agents. Choose **AgentOne → Check for Updates…** with **Include Beta Releases** selected. After relaunch, check for 0.7.1 (51). Keep your existing MCP settings.
 
-[Read the changelog](https://viraf-pro.github.io/agent-one-releases/#changelog) for custom templates, public image imports and previous beta changes.
+[Read the changelog](https://viraf-pro.github.io/agent-one-releases/#changelog) for smoother relaunches, guidance on registry limits and previous beta changes.
 
 ### First installation
 
