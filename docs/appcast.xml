@@ -10,6 +10,25 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <language>en</language>
         <sparkle:bundleIdentifier>local.agentone.mac</sparkle:bundleIdentifier>
         <item>
+            <title>0.6.9</title>
+            <pubDate>Sun, 20 Dec 2026 21:32:31 -0400</pubDate>
+            <link>https://github.com/viraf-pro/agent-one-releases/releases/tag/v0.6.9</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>47</sparkle:version>
+            <sparkle:shortVersionString>0.6.9</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h2>AgentOne 0.6.9 Beta · Build 47</h2>
+<ul>
+<li>After a closed or unanswered Codex check, reconnect Codex if needed. Choose <strong>Check Original Chat</strong> to run a local check and copy a new test for that conversation.</li>
+<li>Connect Agent and VoiceOver show open connections alongside the latest test result, even after a timeout.</li>
+<li>MCP Connections shows verification deadlines and how long it took to detect expiry.</li>
+</ul>
+<p>Finish work, disconnect active agents and turn off virtual computers before updating. Keep your MCP settings.</p>
+]]></description>
+            <enclosure url="https://github.com/viraf-pro/agent-one-releases/releases/download/v0.6.9/AgentOne-0.6.9-arm64.zip" length="22354819" type="application/octet-stream" sparkle:edSignature="vUXdd0Oce6v+00UAI/zidmyDPgZBgIsLyeIYqrRGzV4mrk+tR2p95OhH/WI3CNldMuAKyBxykAIjz0UsSpJMDQ=="/>
+        </item>
+        <item>
             <title>0.6.8</title>
             <pubDate>Sun, 20 Dec 2026 20:50:26 -0400</pubDate>
             <link>https://github.com/viraf-pro/agent-one-releases/releases/tag/v0.6.8</link>
@@ -239,6 +258,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: AbElDm9tUA8td7Czo1ncDPuNlnvMGEVduIghyYDx0YK3T6UFid4ELEvW5WM9RvZZA5nwrYqkm8Ot5t6a2n8UCA==
-length: 19694
+edSignature: sEApx4T9oFzUZptSbV7lov51aZ7SrrIl7C0izEMAUh7K8lS0n+ldhDjVitM9NVf/VX/dFhzMbbUN0pSOLLTaDQ==
+length: 21153
 -->
