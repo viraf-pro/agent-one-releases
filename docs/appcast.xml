@@ -10,6 +10,25 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <language>en</language>
         <sparkle:bundleIdentifier>local.agentone.mac</sparkle:bundleIdentifier>
         <item>
+            <title>0.6.11</title>
+            <pubDate>Mon, 21 Dec 2026 08:45:48 -0400</pubDate>
+            <link>https://github.com/viraf-pro/agent-one-releases/releases/tag/v0.6.11</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>49</sparkle:version>
+            <sparkle:shortVersionString>0.6.11</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h2>AgentOne 0.6.11 Beta · Build 49</h2>
+<ul>
+<li>Update warnings now refresh as verification tests expire and connections close. When everything is clear, choose <strong>Check Again</strong>.</li>
+<li><strong>Check Original Chat</strong> in Codex setup now shows when the connector that answered has closed, even if another connection is open.</li>
+<li>Recovery controls have their own row. Buttons have more space, and opening a second copy can take you to the running app.</li>
+</ul>
+<p>Finish work, disconnect active agents and turn off virtual computers before updating. Keep your existing MCP settings.</p>
+]]></description>
+            <enclosure url="https://github.com/viraf-pro/agent-one-releases/releases/download/v0.6.11/AgentOne-0.6.11-arm64.zip" length="22363904" type="application/octet-stream" sparkle:edSignature="Po3uVuqCIR12N8YcW92maMEm65fEQkgSaE89O/93rwAkWyYTV5mKMMB4UZIsiuWq6bblpcUC5sI7CgPjKKYGAg=="/>
+        </item>
+        <item>
             <title>0.6.10</title>
             <pubDate>Sun, 20 Dec 2026 22:05:56 -0400</pubDate>
             <link>https://github.com/viraf-pro/agent-one-releases/releases/tag/v0.6.10</link>
@@ -277,6 +296,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: QnFFxEJkRKoILMuSs6FIsvP1xvpXt3eNwwfJaxEIqCXoyIJaSEfJOYr0azPdmCuob0zlredFv33CuK6hvV87Bg==
-length: 22674
+edSignature: b/BpJWb1XQkEu5TSKptipj66m3W9JUYzXPsSgikiwGSKSZjDpBbV/mwzIBg0j4wAD9m53LtNTa/KejZCF3hKDQ==
+length: 24189
 -->
