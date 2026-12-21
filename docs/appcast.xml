@@ -10,6 +10,25 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <language>en</language>
         <sparkle:bundleIdentifier>local.agentone.mac</sparkle:bundleIdentifier>
         <item>
+            <title>0.6.10</title>
+            <pubDate>Sun, 20 Dec 2026 22:05:56 -0400</pubDate>
+            <link>https://github.com/viraf-pro/agent-one-releases/releases/tag/v0.6.10</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>48</sparkle:version>
+            <sparkle:shortVersionString>0.6.10</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h2>AgentOne 0.6.10 Beta · Build 48</h2>
+<ul>
+<li>In <strong>Connect Agent → Codex</strong>, choose <strong>Check Original Chat</strong> directly after reconnecting Codex. A local check and a reply from the connector appear separately in MCP Connections.</li>
+<li>Timeout messages now identify which test went unanswered. Other verified connections stay visible.</li>
+<li>Update warnings distinguish a pending test from open connections. Cancelling the test leaves those connections open.</li>
+</ul>
+<p>Finish work, disconnect active agents and turn off virtual computers before updating. Keep your MCP settings.</p>
+]]></description>
+            <enclosure url="https://github.com/viraf-pro/agent-one-releases/releases/download/v0.6.10/AgentOne-0.6.10-arm64.zip" length="22357550" type="application/octet-stream" sparkle:edSignature="KXYvKaHj3RsM7Am0jcFU418b/H9FPlPV6MvrvEqO14bRX5DdCpytQZxiBJsQJdQmqT8P07dAVxSdeKKJ8urOBg=="/>
+        </item>
+        <item>
             <title>0.6.9</title>
             <pubDate>Sun, 20 Dec 2026 21:32:31 -0400</pubDate>
             <link>https://github.com/viraf-pro/agent-one-releases/releases/tag/v0.6.9</link>
@@ -258,6 +277,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: sEApx4T9oFzUZptSbV7lov51aZ7SrrIl7C0izEMAUh7K8lS0n+ldhDjVitM9NVf/VX/dFhzMbbUN0pSOLLTaDQ==
-length: 21153
+edSignature: QnFFxEJkRKoILMuSs6FIsvP1xvpXt3eNwwfJaxEIqCXoyIJaSEfJOYr0azPdmCuob0zlredFv33CuK6hvV87Bg==
+length: 22674
 -->
