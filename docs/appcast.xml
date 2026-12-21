@@ -10,6 +10,25 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <language>en</language>
         <sparkle:bundleIdentifier>local.agentone.mac</sparkle:bundleIdentifier>
         <item>
+            <title>0.7.3</title>
+            <pubDate>Mon, 21 Dec 2026 16:12:43 -0400</pubDate>
+            <link>https://github.com/viraf-pro/agent-one-releases/releases/tag/v0.7.3</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>53</sparkle:version>
+            <sparkle:shortVersionString>0.7.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h2>AgentOne 0.7.3 Beta · Build 53</h2>
+<ul>
+<li>AgentOne now checks which app is in front when reopening its window. Use ⌘H to hide AgentOne or ⌘M to minimize its window.</li>
+<li>Connecting a new Codex chat keeps a reported disconnect in the original chat visible. Finish work, reload MCP in Codex, then choose <strong>Connect Agent → Codex → Check Original Chat</strong>. Paste the new test into the affected conversation.</li>
+<li>Local diagnostics group Sparkle events by update attempt to help explain interrupted downloads and installs.</li>
+</ul>
+<p>Before updating, finish tasks, disconnect active agents and turn off virtual computers. Keep your existing MCP settings.</p>
+]]></description>
+            <enclosure url="https://github.com/viraf-pro/agent-one-releases/releases/download/v0.7.3/AgentOne-0.7.3-arm64.zip" length="22436584" type="application/octet-stream" sparkle:edSignature="GOOkHSLbigQioZRZ771hZb6i2YrM/3kmPC6016gaaP3SQ44gpMfJHfVmu6Bn90B/tFqvDUxHCKuuGtipbud+DQ=="/>
+        </item>
+        <item>
             <title>0.7.2</title>
             <pubDate>Mon, 21 Dec 2026 15:06:15 -0400</pubDate>
             <link>https://github.com/viraf-pro/agent-one-releases/releases/tag/v0.7.2</link>
@@ -354,6 +373,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: SYeoEdNISC7NN+CbQs7HXKW7awNo813/Wv0pHicaHoJL/0p1yxSzKNibrZapCkiRRkDqD4iYmZBQ0Uhht701Ag==
-length: 28847
+edSignature: +V2BSSoyntDacvgrIvcm/ioYrO73dfiwTTeHJkuWcelh+JUFti36x+5BfoxfkPSsQynEELcxPJRqHPUWYvDPAw==
+length: 30435
 -->
