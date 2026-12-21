@@ -10,6 +10,26 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <language>en</language>
         <sparkle:bundleIdentifier>local.agentone.mac</sparkle:bundleIdentifier>
         <item>
+            <title>0.6.7</title>
+            <pubDate>Sun, 20 Dec 2026 20:23:08 -0400</pubDate>
+            <link>https://github.com/viraf-pro/agent-one-releases/releases/tag/v0.6.7</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>45</sparkle:version>
+            <sparkle:shortVersionString>0.6.7</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h2>AgentOne 0.6.7 Beta · Build 45</h2>
+<p>A new Codex chat can work while an older one is still disconnected. After <strong>Recover Connection</strong> succeeds in a fresh chat, choose <strong>Check Original Chat</strong> to test the conversation that had the problem.</p>
+<ul>
+<li><strong>Past test only</strong> means no verified Codex connector is currently open.</li>
+<li>AgentOne tracks each open verified connector separately when checking whether an update can proceed.</li>
+<li><strong>MCP Connections</strong> shows how many calls reached AgentOne when a connector exits without a final report.</li>
+</ul>
+<p>Finish tasks, disconnect active agents and turn off virtual computers before installing. Keep your existing MCP settings.</p>
+]]></description>
+            <enclosure url="https://github.com/viraf-pro/agent-one-releases/releases/download/v0.6.7/AgentOne-0.6.7-arm64.zip" length="22320353" type="application/octet-stream" sparkle:edSignature="1LtSCLjuqYagRRF/12KlRppxClm4i71Kv3tk1VSihSfOaTWa2AZPIfhT6m4fKLl5ZKEKjy044j9NxoWGOh2nBg=="/>
+        </item>
+        <item>
             <title>0.6.6</title>
             <pubDate>Sun, 20 Dec 2026 15:38:00 -0400</pubDate>
             <link>https://github.com/viraf-pro/agent-one-releases/releases/tag/v0.6.6</link>
@@ -200,6 +220,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: ipM0EfF9LAh+hgbHNK656M/nVKmAyKpV07dsxlfRar3pj4FiOQfTUyFCRknrpX5/04Eu+xvrLPW/cw1/h8VHCQ==
-length: 16543
+edSignature: etYlRCpg6O0Y9zTZBOhGqrUeijeT5Sd7pHeP2v7fg9H7jhM5734D3ZuBGjR5IB74bUiO+kVla0Cj+nxLR2UDDw==
+length: 18185
 -->
