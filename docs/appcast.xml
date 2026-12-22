@@ -10,6 +10,25 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <language>en</language>
         <sparkle:bundleIdentifier>local.agentone.mac</sparkle:bundleIdentifier>
         <item>
+            <title>0.7.9</title>
+            <pubDate>Tue, 22 Dec 2026 08:41:09 -0400</pubDate>
+            <link>https://github.com/viraf-pro/agent-one-releases/releases/tag/v0.7.9</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>59</sparkle:version>
+            <sparkle:shortVersionString>0.7.9</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h2>AgentOne 0.7.9 Beta · Build 59</h2>
+<ul>
+<li><strong>More reliable typing in Omarchy.</strong> AgentOne sends long lines in small groups and interrupts typing when you take control. Check the entire line before pressing Return.</li>
+<li><strong>Refresh agent tools after an update.</strong> Compatible clients can request an updated template list. If an older chat is missing a template, finish active work and refresh tools or reconnect with the same MCP settings.</li>
+<li><strong>Clearer pauses and approvals.</strong> Immersive View distinguishes a manual pause from closing the window. Pending requests show Review Request and the access being requested.</li>
+</ul>
+<p>In Omarchy, wait for the desktop or login screen before acting. Update both Macs if you use remote hosts.</p>
+]]></description>
+            <enclosure url="https://github.com/viraf-pro/agent-one-releases/releases/download/v0.7.9/AgentOne-0.7.9-arm64.zip" length="22544724" type="application/octet-stream" sparkle:edSignature="n7SGWwy3WAdZy3w/bnqyP4UBTk4kdLvWfNicUzYZqvWhK2sWlKMjaMAUGUXwMlb5j8PWNiWhBnKpApR1XJW2Ag=="/>
+        </item>
+        <item>
             <title>0.7.8</title>
             <pubDate>Mon, 21 Dec 2026 21:13:29 -0400</pubDate>
             <link>https://github.com/viraf-pro/agent-one-releases/releases/tag/v0.7.8</link>
@@ -470,6 +489,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: Vyf90bF0p3deqS8W2E3uHWfwxUwhWPMAhFmz4VJdVTqCdSgF/l+MgWDh2YwjQ/XgJP/JXOd7Ku87LkjIlY+AAA==
-length: 39621
+edSignature: 98fZAWE8kWJBhsvUCojVCsrHpTTuoCexrwC257k6YSZzgMkmesIhmc4jmnB9OeTkqKRWXo0TYRh9pXREzcsMBg==
+length: 41306
 -->
