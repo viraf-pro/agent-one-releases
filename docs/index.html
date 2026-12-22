@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>AgentOne for Mac · Beta 0.7.7 and changelog</title>
+<title>AgentOne for Mac · Beta 0.7.8 and changelog</title>
 <meta name="description" content="Download AgentOne for Apple Silicon Macs and see what changed in each public beta.">
 <style>
 :root{color-scheme:light dark;font:100%/1.55 system-ui;--ink:light-dark(#182620,#edf5f2);--accent:light-dark(#086652,#6ce2c6);--quiet:light-dark(#515f5b,#acbbb6);--line:light-dark(#d9e3df,#35443f)}
@@ -34,12 +34,12 @@ li+li{margin-top:.6rem}
 </head>
 <body>
 <main>
-<nav aria-label="Release information"><strong class="version">Beta 0.7.7 · Build 57</strong><a href="#changelog">Changelog ↓</a></nav>
+<nav aria-label="Release information"><strong class="version">Beta 0.7.8 · Build 58</strong><a href="#changelog">Changelog ↓</a></nav>
 <h1>AgentOne for Mac</h1>
 <p class="lead">Give your AI agent an isolated Linux computer on your Mac. Watch it work, take control when needed and keep its files in Saved Work.</p>
 <div class="actions">
-<a class="download" href="https://github.com/viraf-pro/agent-one-releases/releases/download/v0.7.7/AgentOne-0.7.7-arm64.dmg">Download the DMG</a>
-<a href="https://github.com/viraf-pro/agent-one-releases/releases/tag/v0.7.7">Release notes, ZIP and checksums</a>
+<a class="download" href="https://github.com/viraf-pro/agent-one-releases/releases/download/v0.7.8/AgentOne-0.7.8-arm64.dmg">Download the DMG</a>
+<a href="https://github.com/viraf-pro/agent-one-releases/releases/tag/v0.7.8">Release notes, ZIP and checksums</a>
 </div>
 <p class="meta">Apple Silicon · macOS 26 or later · Signed and notarized · HakoVM included</p>
 <p><strong>First install</strong> — Open the disk image, drag AgentOne to Applications and launch it from there. Open Templates to prepare a computer. Use trusted clients and test data during the beta.</p>
@@ -47,6 +47,16 @@ li+li{margin-top:.6rem}
 
 <section id="changelog" aria-labelledby="history">
 <h2 id="history">Changelog</h2>
+<article id="v0-7-8">
+<header><h3><a href="https://github.com/viraf-pro/agent-one-releases/releases/tag/v0.7.8">0.7.8</a> · A persistent Omarchy desktop</h3><span class="meta">Build 58 · <time datetime="2026-12-22">22 Dec 2026</time></span></header>
+<ul>
+<li><strong>Keep an Omarchy desktop on this Mac.</strong> Choose Templates → Omarchy → Prepare, select the signed <a href="https://github.com/omacom/try-omarchy/releases/tag/v1.5.0">Try Omarchy 1.5.0 app</a>, then create a computer. Allow 30 GiB free for the first setup. The runtime is a separate download.</li>
+<li><strong>Pick up where you left off.</strong> Choose “Until I remove it” to keep the computer in the sidebar. Each computer has a private 20 GiB system disk for apps, settings and files. Removing the computer keeps the entire disk in Saved Work unless you choose Trash.</li>
+<li><strong>Watch or take control.</strong> Use an agent to work through the desktop, switch to Immersive View, or take over to finish setup. Option acts as Super during takeover. Press Control–Escape to pause.</li>
+<li><strong>Choose network access.</strong> Omarchy starts offline. Enable Public web only for filtered DNS and public IPv4 traffic on ports 80 and 443.</li>
+</ul>
+<p>Use test accounts. The disk keeps sign-ins, and there is no one-click reimport yet. The Offline VM Lab remains disposable. Keep your existing MCP settings.</p>
+</article>
 <article id="v0-7-7">
 <header><h3><a href="https://github.com/viraf-pro/agent-one-releases/releases/tag/v0.7.7">0.7.7</a> · A sidebar section for each Mac</h3><span class="meta">Build 57 · <time datetime="2026-12-22">22 Dec 2026</time></span></header>
 <ul>

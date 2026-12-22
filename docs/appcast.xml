@@ -10,6 +10,26 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <language>en</language>
         <sparkle:bundleIdentifier>local.agentone.mac</sparkle:bundleIdentifier>
         <item>
+            <title>0.7.8</title>
+            <pubDate>Mon, 21 Dec 2026 21:13:29 -0400</pubDate>
+            <link>https://github.com/viraf-pro/agent-one-releases/releases/tag/v0.7.8</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>58</sparkle:version>
+            <sparkle:shortVersionString>0.7.8</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h2>AgentOne 0.7.8 Beta · Build 58</h2>
+<ul>
+<li><strong>Keep an Omarchy desktop on this Mac.</strong> Choose Templates → Omarchy → Prepare, select the signed <a href="https://github.com/omacom/try-omarchy/releases/tag/v1.5.0">Try Omarchy 1.5.0 app</a>, then create a computer. Allow 30 GiB free for the first setup. The runtime is a separate download.</li>
+<li><strong>Pick up where you left off.</strong> Choose “Until I remove it” to keep the computer in the sidebar. Each computer has a private 20 GiB system disk for apps, settings and files. Removing the computer keeps the entire disk in Saved Work unless you choose Trash.</li>
+<li><strong>Watch or take control.</strong> Use an agent to work through the desktop, switch to Immersive View, or take over to finish setup. Option acts as Super during takeover. Press Control–Escape to pause.</li>
+<li><strong>Choose network access.</strong> Omarchy starts offline. Enable Public web only for filtered DNS and public IPv4 traffic on ports 80 and 443.</li>
+</ul>
+<p>Use test accounts. The system disk keeps sign-ins. Finish tasks, disconnect agents and turn off virtual computers before updating. Keep your existing MCP settings.</p>
+]]></description>
+            <enclosure url="https://github.com/viraf-pro/agent-one-releases/releases/download/v0.7.8/AgentOne-0.7.8-arm64.zip" length="22538734" type="application/octet-stream" sparkle:edSignature="BKKwu4bnTL2cFzWiR68RWS1iGXfwjBTSNgpSWh9RL6nU9eVsTr0jkf8aBNzNrdMKch9LAp8Rso64IqYDNUEpBw=="/>
+        </item>
+        <item>
             <title>0.7.7</title>
             <pubDate>Mon, 21 Dec 2026 20:34:11 -0400</pubDate>
             <link>https://github.com/viraf-pro/agent-one-releases/releases/tag/v0.7.7</link>
@@ -450,6 +470,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: +QfNkSi9vR3QzgMr2BT8AZW2UVJ7rXOvRBG+mrSf5BSeeompZTxyn8OMxn3eOl1zW6QbXFRqogcG45ALRoA6CA==
-length: 37527
+edSignature: Vyf90bF0p3deqS8W2E3uHWfwxUwhWPMAhFmz4VJdVTqCdSgF/l+MgWDh2YwjQ/XgJP/JXOd7Ku87LkjIlY+AAA==
+length: 39621
 -->
