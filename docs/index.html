@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>AgentOne for Mac · Beta 0.7.10 and changelog</title>
+<title>AgentOne for Mac · Beta 0.7.11 and changelog</title>
 <meta name="description" content="Download AgentOne for Apple Silicon Macs and see what changed in each public beta.">
 <style>
 :root{color-scheme:light dark;font:100%/1.55 system-ui;--ink:light-dark(#182620,#edf5f2);--accent:light-dark(#086652,#6ce2c6);--quiet:light-dark(#515f5b,#acbbb6);--line:light-dark(#d9e3df,#35443f)}
@@ -34,12 +34,12 @@ li+li{margin-top:.6rem}
 </head>
 <body>
 <main>
-<nav aria-label="Release information"><strong class="version">Beta 0.7.10 · Build 60</strong><a href="#changelog">Changelog ↓</a></nav>
+<nav aria-label="Release information"><strong class="version">Beta 0.7.11 · Build 61</strong><a href="#changelog">Changelog ↓</a></nav>
 <h1>AgentOne for Mac</h1>
 <p class="lead">Give your AI agent an isolated Linux computer on your Mac. Watch it work, take control when needed and keep its files in Saved Work.</p>
 <div class="actions">
-<a class="download" href="https://github.com/viraf-pro/agent-one-releases/releases/download/v0.7.10/AgentOne-0.7.10-arm64.dmg">Download the DMG</a>
-<a href="https://github.com/viraf-pro/agent-one-releases/releases/tag/v0.7.10">Release notes, ZIP and checksums</a>
+<a class="download" href="https://github.com/viraf-pro/agent-one-releases/releases/download/v0.7.11/AgentOne-0.7.11-arm64.dmg">Download the DMG</a>
+<a href="https://github.com/viraf-pro/agent-one-releases/releases/tag/v0.7.11">Release notes, ZIP and checksums</a>
 </div>
 <p class="meta">Apple Silicon · macOS 26 or later · Signed and notarized · HakoVM included</p>
 <p><strong>First install</strong> — Open the disk image, drag AgentOne to Applications and launch it from there. Open Templates to prepare a computer. Use trusted clients and test data during the beta.</p>
@@ -47,6 +47,15 @@ li+li{margin-top:.6rem}
 
 <section id="changelog" aria-labelledby="history">
 <h2 id="history">Changelog</h2>
+<article id="v0-7-11">
+<header><h3><a href="https://github.com/viraf-pro/agent-one-releases/releases/tag/v0.7.11">0.7.11</a> · Clearer browser permissions and MCP tool refresh</h3><span class="meta">Build 61 · <time datetime="2026-12-22">22 Dec 2026</time></span></header>
+<ul>
+<li><strong>Choose browser permissions directly.</strong> When a local browser requests shell commands, match the code and choose Deny, Allow Desktop Only, or Allow Desktop and Shell. Only the last choice grants direct commands for this connection.</li>
+<li><strong>Refresh missing tools.</strong> AgentOne now alerts compatible clients when their tool list needs refreshing. If a client still shows old options, finish active work and refresh its tools or reconnect. Keep your MCP settings.</li>
+<li><strong>See why work paused.</strong> Updates preserve the original pause reason and time when available. AgentOne also tells you when a temporary computer was removed before it created any work.</li>
+</ul>
+<p>Check the choice and the resulting grant in MCP Connections. Desktop control still permits typing in a terminal. Web access and Mac ports require separate approval.</p>
+</article>
 <article id="v0-7-10">
 <header><h3><a href="https://github.com/viraf-pro/agent-one-releases/releases/tag/v0.7.10">0.7.10</a> · Browser computers with optional shell commands</h3><span class="meta">Build 60 · <time datetime="2026-12-22">22 Dec 2026</time></span></header>
 <ul>
