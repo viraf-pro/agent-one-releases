@@ -10,6 +10,25 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <language>en</language>
         <sparkle:bundleIdentifier>local.agentone.mac</sparkle:bundleIdentifier>
         <item>
+            <title>0.7.6</title>
+            <pubDate>Mon, 21 Dec 2026 20:07:23 -0400</pubDate>
+            <link>https://github.com/viraf-pro/agent-one-releases/releases/tag/v0.7.6</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>56</sparkle:version>
+            <sparkle:shortVersionString>0.7.6</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h2>AgentOne 0.7.6 Beta · Build 56</h2>
+<ul>
+<li>Your computers now appear first. Click <strong>+</strong> beside Computers or This Mac, or press <strong>⌘N</strong>, to add one. Hover over a computer for actions or right-click it.</li>
+<li>Open <strong>Library</strong> for Templates and Saved Work. Open <strong>Connections</strong> for Connect Agent, MCP Connections and Remote Hosts. The badge counts verified connections that are still open.</li>
+<li>Off computers take one line. Active computers show what’s happening, and requests that need your attention move up the list. Agent Access stays at the bottom when you scroll.</li>
+</ul>
+<p>Finish work, disconnect active agents and turn off virtual computers before updating. Keep your existing MCP settings.</p>
+]]></description>
+            <enclosure url="https://github.com/viraf-pro/agent-one-releases/releases/download/v0.7.6/AgentOne-0.7.6-arm64.zip" length="22472756" type="application/octet-stream" sparkle:edSignature="yf7SxrHbrVRW7FHKBBE90H5/UAgHZ9RvkVPU5ukuGTyBwneBo801n8p29yOJYHFANTSO9kDuGE5XFOgsS3TpAw=="/>
+        </item>
+        <item>
             <title>0.7.5</title>
             <pubDate>Mon, 21 Dec 2026 18:02:39 -0400</pubDate>
             <link>https://github.com/viraf-pro/agent-one-releases/releases/tag/v0.7.5</link>
@@ -411,6 +430,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: yzaR1crvj6wA9mY1EK9QzxX9pjGRqYoNMQ/JZ9RGh2ghDHq5GJew6/jG0Bof4TfFEVDQ1ccXUr6/PLJzMKm9BQ==
-length: 33924
+edSignature: zgkc4ywbeiqMzHeX6a1PJ1LXZa3zcrAtOJzwZTwXvmUvRK4zGgHlawdbdRqxBGw1wOcOq+oPnJB3XIkQMpZdBQ==
+length: 35593
 -->

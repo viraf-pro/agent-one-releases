@@ -4,21 +4,21 @@ Give your AI agent an isolated Linux computer on your Mac. Watch it work, take c
 
 AgentOne is a personal project by [Viraf Sarkari](https://github.com/viraf-pro). This repository hosts release information and the signed update feed. The application source is private.
 
-## AgentOne 0.7.5 Beta
+## AgentOne 0.7.6 Beta
 
-**[Download the DMG](https://github.com/viraf-pro/agent-one-releases/releases/download/v0.7.5/AgentOne-0.7.5-arm64.dmg)** · [Release notes, ZIP and checksums](https://github.com/viraf-pro/agent-one-releases/releases/tag/v0.7.5)
+**[Download the DMG](https://github.com/viraf-pro/agent-one-releases/releases/download/v0.7.6/AgentOne-0.7.6-arm64.dmg)** · [Release notes, ZIP and checksums](https://github.com/viraf-pro/agent-one-releases/releases/tag/v0.7.6)
 
 Requires Apple Silicon and macOS 26 or later. The disk image and app are signed and notarized. HakoVM is included. Use trusted clients and test data during the beta.
 
-**Updating from 0.5.4 through 0.7.4?** Finish tasks, turn off virtual computers and disconnect active agents. Choose **AgentOne → Check for Updates…** with **Include Beta Releases** selected. After relaunch, check for 0.7.5 (55). Keep your existing MCP settings.
+**Updating from 0.5.4 through 0.7.5?** Finish tasks, turn off virtual computers and disconnect active agents. Choose **AgentOne → Check for Updates…** with **Include Beta Releases** selected. After relaunch, check for 0.7.6 (56). Keep your existing MCP settings.
 
-[Read the changelog](https://viraf-pro.github.io/agent-one-releases/#changelog) for dashboard focus, original chat checks in Codex, update diagnostics and previous beta changes.
+[Read the changelog](https://viraf-pro.github.io/agent-one-releases/#changelog) for the redesigned sidebar and previous beta changes.
 
 ### First installation
 
 1. Open the DMG, drag AgentOne into Applications and launch the installed app.
-2. Open **Templates** and prepare **Alpine · Browser Mini** for a desktop, or choose **Import Image…** and enter a trusted public Linux ARM64 image such as `python:3.13-alpine` for commands.
-3. Use **Connect Agent** (⌘K) to set up and verify your agent client.
+2. Open **Library → Templates** and prepare **Alpine · Browser Mini** for a desktop, or choose **Import Image…** and enter a trusted public Linux ARM64 image such as `python:3.13-alpine` for commands.
+3. Use **Connections → Connect Agent** (⌘K) to set up and verify your agent client.
 
 If you're upgrading from 0.5.3 or earlier, finish your tasks, turn off the computers and quit AgentOne. Replace the app in its existing location to preserve your MCP command. Reopen AgentOne and reconnect your client. Update both Macs separately if using a remote host.
 
