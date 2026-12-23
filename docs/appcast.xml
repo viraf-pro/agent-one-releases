@@ -10,6 +10,25 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <language>en</language>
         <sparkle:bundleIdentifier>local.agentone.mac</sparkle:bundleIdentifier>
         <item>
+            <title>0.7.12</title>
+            <pubDate>Wed, 23 Dec 2026 10:15:58 -0400</pubDate>
+            <link>https://github.com/viraf-pro/agent-one-releases/releases/tag/v0.7.12</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>68</sparkle:version>
+            <sparkle:shortVersionString>0.7.12</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h2>AgentOne 0.7.12 Beta · Build 68</h2>
+<ul>
+<li><strong>Run Turnstone Server on your Mac.</strong> Choose Connections → Turnstone Server to prepare a headless Ubuntu 24.04 ARM64 computer. Its private disk keeps the server identity and /data across clean shutdowns.</li>
+<li><strong>Install now and link later.</strong> Choose Install Only, wait for Ready to link and turn off the server. After restarting, use a fresh command to link. AgentOne checks the saved download and reuses it when the release still matches.</li>
+<li><strong>Check the right server.</strong> Match the requested name in Turnstone → Settings → Devices and confirm it is online before sending work. Check Service reports the Linux service separately.</li>
+</ul>
+<p>Finish tasks, disconnect active agents and turn off virtual computers before installing. Keep your MCP settings. Turnstone Server is optional and needs at least 24 GiB free on APFS.</p>
+]]></description>
+            <enclosure url="https://github.com/viraf-pro/agent-one-releases/releases/download/v0.7.12/AgentOne-0.7.12-arm64.zip" length="22649975" type="application/octet-stream" sparkle:edSignature="L5ITU2dbjTnqxP0iLJsuQtV6+sVcb84unwAWFAM9/ChtDpRITD+MOHQQRxViCKsfd1/eFSB+dyVZc7di2GJdBA=="/>
+        </item>
+        <item>
             <title>0.7.11</title>
             <pubDate>Tue, 22 Dec 2026 12:12:48 -0400</pubDate>
             <link>https://github.com/viraf-pro/agent-one-releases/releases/tag/v0.7.11</link>
@@ -527,6 +546,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: cs5x1dTj4kkdPQyQTKXgala4nNjiaQRAm5tl2AMMhFJhUc0HFI1+/l9N4k6idrpHpNnwrZVr+k6FG1W7xVt9DA==
-length: 44820
+edSignature: XRyd6zvPkRTqwTlBeVbmGCNM+WbaUZRIfPbzvTNGoQ4r7HRiCaqBYkSQCUngIuqfml+h7h4pW0N9ZKtWJA2vAQ==
+length: 46653
 -->

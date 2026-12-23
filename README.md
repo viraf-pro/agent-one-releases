@@ -4,15 +4,26 @@ Give your AI agent an isolated Linux computer on your Mac. Watch it work, take c
 
 AgentOne is a personal project by [Viraf Sarkari](https://github.com/viraf-pro). This repository hosts release information and the signed update feed. The application source is private.
 
-## AgentOne 0.7.11 Beta
+## AgentOne 0.7.12 Beta
 
-**[Download the DMG](https://github.com/viraf-pro/agent-one-releases/releases/download/v0.7.11/AgentOne-0.7.11-arm64.dmg)** · [Release notes, ZIP and checksums](https://github.com/viraf-pro/agent-one-releases/releases/tag/v0.7.11)
+**[Download the DMG](https://github.com/viraf-pro/agent-one-releases/releases/download/v0.7.12/AgentOne-0.7.12-arm64.dmg)** · [Release notes, ZIP and checksums](https://github.com/viraf-pro/agent-one-releases/releases/tag/v0.7.12)
 
 Requires Apple Silicon and macOS 26 or later. The disk image and app are signed and notarized. HakoVM is included. Use trusted clients and test data during the beta.
 
-**Updating from 0.5.4 through 0.7.10?** Finish tasks, turn off virtual computers and disconnect active agents. Choose **AgentOne → Check for Updates…** with **Include Beta Releases** selected. After relaunch, check for 0.7.11 (61). Keep your existing MCP settings.
+**Updating from 0.5.4 through 0.7.11?** Finish tasks, turn off virtual computers and disconnect active agents. Choose **AgentOne → Check for Updates…** with **Include Beta Releases** selected. After relaunch, check for 0.7.12 (68). Keep your existing MCP settings.
 
-[Read the changelog](https://viraf-pro.github.io/agent-one-releases/#v0-7-11) for the new permission choices, tool refresh and pause diagnostics.
+[Read the changelog](https://viraf-pro.github.io/agent-one-releases/#v0-7-12) for Turnstone Server and two-stage setup.
+
+### Run Turnstone Server
+
+1. Open **Connections → Turnstone Server**. Allow at least 24 GiB free on APFS. Choose **Prepare Ubuntu**, then **Start Server** and review web access.
+2. Choose **Verify Installer** and wait for **Ready for setup**. In Turnstone, open **Settings → Devices → Add a computer** and copy a fresh server command. Paste it only into AgentOne’s secure field.
+3. Choose **Install Turnstone** and review permissions. **Install and Link** can finish in one step. **Install Only** lets you return later. Wait for **Ready to link** before turning off the server.
+4. To finish later, start the same server and use **Link Server** with a fresh command. Match the server name and confirm it is online in Turnstone Devices. Check the model on that server before sending work.
+
+The Ubuntu disk keeps the server identity and `/data` separately from Saved Work. Wait for **Off** before quitting or updating. Remove an unwanted server from Turnstone Devices before moving its disk to Trash. If you only need MCP, use **Connect Agent** as before.
+
+### Other features
 
 **Try a browser command** — Ask your agent to request a new local Debian Browser or Alpine Browser Mini with `shell_commands: true`. Match the code in AgentOne. Choose **Allow Desktop and Shell** to grant direct commands for this connection. Ask the agent to verify `shell_commands_approved`, run `id -u && pwd` and open a test page. Use **Allow Desktop Only** to decline direct commands while allowing desktop control, or **Deny** to reject the connection.
 
@@ -24,7 +35,7 @@ Requires Apple Silicon and macOS 26 or later. The disk image and app are signed 
 2. Open **Library → Templates** and prepare **Alpine · Browser Mini** for a desktop, or choose **Import Image…** and enter a trusted public Linux ARM64 image such as `python:3.13-alpine` for commands.
 3. Use **Connections → Connect Agent** (⌘K) to set up and verify your agent client.
 
-If you're upgrading from 0.5.3 or earlier, finish your tasks, turn off the computers and quit AgentOne. Replace the app in its existing location to preserve your MCP command. Reopen AgentOne and reconnect your client. If you use remote hosts, update both Macs to 0.7.11.
+If you're upgrading from 0.5.3 or earlier, finish your tasks, turn off the computers and quit AgentOne. Replace the app in its existing location to preserve your MCP command. Reopen AgentOne and reconnect your client. If you use remote hosts, update both Macs to 0.7.12.
 
 For future releases, choose **AgentOne → Check for Updates…**. The **Software Update** submenu lets you enable daily checks and choose stable or beta updates. GitHub's source archives contain only the release site files.
 
