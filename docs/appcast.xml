@@ -10,6 +10,25 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <language>en</language>
         <sparkle:bundleIdentifier>local.agentone.mac</sparkle:bundleIdentifier>
         <item>
+            <title>1.0.0</title>
+            <pubDate>Thu, 24 Dec 2026 21:09:17 -0400</pubDate>
+            <link>https://github.com/viraf-pro/agent-one-releases/releases/tag/v1.0.0</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>85</sparkle:version>
+            <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h2>AgentOne 1.0.0 Beta · Build 85</h2>
+<ul>
+<li><strong>Try one task.</strong> Open Help → First Task Guide to set up a computer, verify your agent and save a file.</li>
+<li><strong>Choose your environment.</strong> Import private Linux ARM64 images or a local OCI archive, build from a limited offline recipe and review template storage.</li>
+<li><strong>Follow the work.</strong> Run cancellable browser jobs with shell approval, save a silent guest recording for up to five minutes or retrieve a small work file from an inactive remote computer.</li>
+</ul>
+<p>Finish tasks, disconnect agents and turn off virtual computers before updating. Keep your MCP settings. Update both Macs for remote access. Use test data during the beta.</p>
+]]></description>
+            <enclosure url="https://github.com/viraf-pro/agent-one-releases/releases/download/v1.0.0/AgentOne-1.0.0-arm64.zip" length="22827290" type="application/octet-stream" sparkle:edSignature="3PTc3Id5MTEd7v2A79Hd4KwfqMS0CossJTO85WmIwHwHu7yBzgmapge/aogfpIhDZ9tMDS2a91YpnOOIWVcCBA=="/>
+        </item>
+        <item>
             <title>0.7.12</title>
             <pubDate>Wed, 23 Dec 2026 10:15:58 -0400</pubDate>
             <link>https://github.com/viraf-pro/agent-one-releases/releases/tag/v0.7.12</link>
@@ -546,6 +565,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: XRyd6zvPkRTqwTlBeVbmGCNM+WbaUZRIfPbzvTNGoQ4r7HRiCaqBYkSQCUngIuqfml+h7h4pW0N9ZKtWJA2vAQ==
-length: 46653
+edSignature: oGrGT9GOWMlm9tbt/oWQngJUnGYfHyGalVrnl+KFvdIz8E8CdE1Hue4w8Z5G2Gqc+xMbYpDFjw9nf2vkK9LyBA==
+length: 48291
 -->
