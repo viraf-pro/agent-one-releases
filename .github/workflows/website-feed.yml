@@ -1,0 +1,55 @@
+name: AgentOne website feed
+on:
+  release:
+    types: [published, edited, unpublished, deleted, released, prereleased]
+  workflow_dispatch:
+  schedule:
+    # Reconcile missed events and assets added after publication.
+    - cron: '23 4 * * *'
+
+permissions:
+  contents: write
+concurrency: agentone-website-feed
+
+jobs:
+  feed:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          ref: main
+      - name: Test the feed generator
+        run: python3 -B -m unittest discover -s .github/feed
+      - name: Build the public beta history
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EVENT_TAG: ${{ github.event.release.tag_name }}
+          NEW_BETA: ${{ github.event.action == 'published' && github.event.release.prerelease }}
+        shell: bash
+        run: |
+          for attempt in 1 2 3 4 5; do
+            gh api "repos/$GITHUB_REPOSITORY/releases?per_page=100" --paginate |
+              jq -s 'add' | python3 .github/feed/generate.py > "$RUNNER_TEMP/releases.json"
+            if [[ "$NEW_BETA" != true || ! "$EVENT_TAG" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]] ||
+              jq -e --arg tag "$EVENT_TAG" 'any(.[]; "v"+.version == $tag)' "$RUNNER_TEMP/releases.json" >/dev/null; then
+              exit 0
+            fi
+            if [[ "$attempt" != 5 ]]; then sleep 30; fi
+          done
+          echo "::error::New beta has no matching uploaded arm64 DMG. Check the assets and rerun this workflow."
+          exit 1
+      - name: Publish only the website feed
+        shell: bash
+        run: |
+          if git ls-remote --exit-code --heads origin website-feed >/dev/null; then
+            git fetch --depth=1 origin refs/heads/website-feed
+            git switch -c website-feed FETCH_HEAD
+          else
+            git switch --orphan website-feed
+          fi
+          cp "$RUNNER_TEMP/releases.json" releases.json
+          git add -- releases.json
+          if git diff --cached --quiet; then exit 0; fi
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Refresh the AgentOne public beta feed'
+          git push origin HEAD:refs/heads/website-feed

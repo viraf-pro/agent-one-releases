@@ -42,3 +42,9 @@ If you're upgrading from 0.5.3 or earlier, finish your tasks, turn off the compu
 For future releases, choose **AgentOne → Check for Updates…**. The **Software Update** submenu lets you enable daily checks and choose stable or beta updates. GitHub's source archives contain only the release site files.
 
 [Update feed](https://viraf-pro.github.io/agent-one-releases/appcast.xml) · [Release information](https://viraf-pro.github.io/agent-one-releases/)
+
+## Website updates
+
+Publishing a GitHub prerelease with a tag such as `v1.0.1` refreshes the [website feed](https://github.com/viraf-pro/agent-one-releases/actions/workflows/website-feed.yml). Upload `AgentOne-1.0.1-arm64.dmg` before publishing the draft. Include the build number as `Build 86` and a bulleted `### What changed` section in the release notes. Use the actual version and build for each release.
+
+The workflow also reconciles edits and withdrawals, runs daily, and can be rerun with **Run workflow** after a late upload. It writes only `releases.json` on the generated `website-feed` branch. Continue to publish and sign the Sparkle appcast separately.
