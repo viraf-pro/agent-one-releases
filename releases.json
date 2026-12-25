@@ -1,0 +1,330 @@
+[
+  {
+    "version": "1.0.0",
+    "build": 85,
+    "date": "2026-12-25",
+    "title": "AgentOne 1.0.0 Beta",
+    "changes": [
+      "Start with one task. Open Help → First Task Guide to prepare a Linux computer, verify an agent connection and save a file.",
+      "Bring your own tools. Import a Linux ARM64 image from a supported private registry or a local, uncompressed OCI archive with one manifest. You can also build from a limited offline recipe. Use trusted images and read-only registry tokens.",
+      "Watch a browser job run. Agents can use accessibility information and run cancellable background commands on a local browser computer with approved shell access.",
+      "Record the guest. Choose Record Guest from a supported computer’s context menu to save up to five minutes of silent MP4 video. Taking control or pausing stops recording. Keep sensitive information off the guest screen.",
+      "Bring a file home. Use Get File on an inactive SSH-managed computer to copy a regular file up to 2 MiB from the top level of its work folder. AgentOne checks the file and preserves existing files.",
+      "Review storage. Inspect prepared templates and remove unused images. Check free disk space before preparing another desktop."
+    ]
+  },
+  {
+    "version": "0.7.12",
+    "build": 68,
+    "date": "2026-12-23",
+    "title": "AgentOne 0.7.12 Beta",
+    "changes": [
+      "Run a headless Turnstone Server on your Apple Silicon Mac. Connections → Turnstone Server prepares a dedicated Ubuntu 24.04 ARM64 VM. Keep using Connect Agent if you only want to connect an existing MCP client."
+    ]
+  },
+  {
+    "version": "0.7.11",
+    "build": 61,
+    "date": "2026-12-22",
+    "title": "Clearer browser permissions and MCP tool refresh",
+    "changes": [
+      "Choose the access level in one click. When an agent requests direct commands on a new local Debian Browser or Alpine Browser Mini, match the code in AgentOne. Choose Deny, Allow Desktop Only, or Allow Desktop and Shell. Only the last option grants direct shell commands, and only until disconnect. Desktop control still allows typing in a terminal. Public web and Mac port access require separate approval.",
+      "Check the decision. MCP Connections shows the choice and the resulting grant separately. Ask your agent to check shell_commands_approved in computer_status before requesting command access.",
+      "Recover missing tools. AgentOne can notify compatible clients when tool definitions change or discovery was skipped. If a client still omits shell_commands, finish active work and refresh its tools or reconnect AgentOne. Keep the existing MCP configuration.",
+      "Read clearer diagnostics. A paused update keeps the original reason and time when available. Older versions may only record that access was paused. Disconnecting a new temporary computer before it starts now reports when no work was created."
+    ]
+  },
+  {
+    "version": "0.7.10",
+    "build": 60,
+    "date": "2026-12-22",
+    "title": "Browser computers with optional shell commands",
+    "changes": [
+      "AgentOne 0.7.10 (build 60) lets an agent use Chromium and run commands in the same local Linux computer. Requires Apple Silicon and macOS 26 or later. HakoVM is included.",
+      "1. Prepare Debian · Browser or Alpine · Browser Mini in Templates. Ask your agent to request a new local browser computer with shell_commands: true in computer_connect. 2. Match the pairing code in AgentOne. Check Allow shell commands for this connection if you want direct commands, then choose Allow Connection. The checkbox starts off. Desktop control alone still allows typing in a terminal. 3. Ask the agent to confirm shell_commands_approved in computer_status, acquire the computer and run id -u && pwd. Expect 1000 and /work. Try opening a test page in Chromium and saving a result. A Mac port or public web access requires separate approval.",
+      "Commands run as the Linux user agent for up to 120 seconds, with 64 KiB of output per stream. Pausing or taking control interrupts the foreground command group. Previously written files and detached programs may remain. Check before retrying. Disconnecting ends the grant. This option is unavailable with saved keys, remote browsers, Omarchy and Light desktops."
+    ]
+  },
+  {
+    "version": "0.7.9",
+    "build": 59,
+    "date": "2026-12-22",
+    "title": "AgentOne 0.7.9 Beta",
+    "changes": [
+      "AgentOne sends long lines in small groups to reduce dropped characters. Taking control interrupts the remaining text. Check the full line before pressing Return. If typing stops, inspect the guest before trying again.",
+      "Omarchy now distinguishes a connected display from a desktop that’s ready to use. Wait for setup or sign-in to finish before handing control back.",
+      "In Immersive View, pressing Control–Escape or clicking Pause records a manual pause. Closing the window records a separate reason. Pending requests show Review Request with the requested access."
+    ]
+  },
+  {
+    "version": "0.7.8",
+    "build": 58,
+    "date": "2026-12-22",
+    "title": "AgentOne 0.7.8 Beta",
+    "changes": [
+      "You can now give an agent an Omarchy computer that keeps its installed apps, settings and files across restarts.",
+      "1. Open Templates → Omarchy → Prepare and select the signed Try Omarchy 1.5.0 app. This separate runtime is required only for Omarchy. The first setup downloads about 3.34 GB and needs 30 GiB of free space. 2. Choose New Computer → Omarchy on this Mac. Select Until I remove it to keep it in the sidebar. Networking defaults to offline. Public web only allows filtered DNS and public IPv4 TCP ports 80 and 443. 3. Start the computer and wait for the setup prompt. Click Take Control and press Return. Try Immersive View for a full-screen desktop. Option acts as Super, and Control–Escape pauses control.",
+      "Agents can request desktop-omarchy with lifecycle: \"persistent\". Use desktop observation and input. The template supports US ASCII text. Shell execution, shared work folders, Mac port grants, snapshots and remote provisioning are unavailable for Omarchy in this beta.",
+      "Use test accounts and data. Each 20 GiB disk keeps sign-ins as well as files. Removing a computer preserves its complete disk in Saved Work unless you choose Trash. There is no one-click disk reimport yet. File → Offline VM Lab still starts a disposable preview."
+    ]
+  },
+  {
+    "version": "0.7.7",
+    "build": 57,
+    "date": "2026-12-22",
+    "title": "AgentOne 0.7.7 Beta",
+    "changes": [
+      "Keep the right computers in view. Each saved Mac has its own section. Hover over the heading and use the arrow to collapse it. Your desktop stays open, and AgentOne remembers which sections you collapsed.",
+      "Choose where to create a computer. Click + beside an online Mac. AgentOne checks that Mac’s identity, version and access before showing the form. ⌘N still creates locally.",
+      "Manage a remote Mac. Hover over the status icon for details. Right-click the heading to manage, reconnect or forget the host. Reconnect refreshes the list without repeating agent commands. Forget asks for confirmation, disconnects local agents and leaves remote computers and files in place.",
+      "Make more room for the desktop. Use the button beside the computer name or press ⌃⌘S to hide or show the sidebar. The add buttons line up with the status dots and the MCP count is centered."
+    ]
+  },
+  {
+    "version": "0.7.6",
+    "build": 56,
+    "date": "2026-12-22",
+    "title": "AgentOne 0.7.6 Beta",
+    "changes": [
+      "Add and manage computers. Click + beside Computers or This Mac, or press ⌘N. Hover over a computer for actions or right-click it. The window toolbar stays the same.",
+      "Find your tools. Expand Library for Templates and Saved Work. Expand Connections for Connect Agent, MCP Connections and Remote Hosts. The badge counts open, verified MCP connections. One client can have several.",
+      "Follow activity. Off computers take one line. Active computers show their status, and requests for help move up the list. Agent Access stays at the bottom as you scroll. Resize the sidebar or use View → Toggle Sidebar (⌃⌘S)."
+    ]
+  },
+  {
+    "version": "0.7.5",
+    "build": 55,
+    "date": "2026-12-21",
+    "title": "AgentOne 0.7.5 Beta",
+    "changes": [
+      "Dashboard focus. AgentOne groups closely spaced requests to reopen the dashboard. If you have no templates, setup guidance stays in the main window so a separate panel won’t take keyboard focus.",
+      "Codex recovery. If an earlier test succeeded but no verified connector is open, Connect Agent → Codex highlights Check Original Chat. If the original chat reports “Transport closed”, finish active work, reload MCP in Codex or restart Codex, then run a fresh check in the affected chat. A successful test in another chat can’t confirm recovery. Review interrupted work before retrying.",
+      "Update diagnostics. Logs distinguish the installed build from the offered build. For future updates from 0.7.5, AgentOne can link an update attempt to the next matching startup and record whether the dashboard received keyboard focus."
+    ]
+  },
+  {
+    "version": "0.7.4",
+    "build": 54,
+    "date": "2026-12-21",
+    "title": "AgentOne 0.7.4 Beta",
+    "changes": [
+      "Dashboard focus. AgentOne combines overlapping requests to show the window during launch. Closing the window or switching apps cancels the pending focus request.",
+      "Codex recovery. If your chat already says “Transport closed”, choose Connect Agent → Codex → Transport Closed before starting a test. Finish active work, reload MCP in Codex or restart Codex, then choose Check Original Chat. Paste the new test into the affected conversation. A working connection in another chat can’t confirm that this one recovered. Review interrupted work before retrying.",
+      "Update diagnostics. Local logs distinguish an up-to-date app, compatibility limits, cancellations and failures. A normal “You’re up to date” result no longer appears as an aborted check."
+    ]
+  },
+  {
+    "version": "0.7.3",
+    "build": 53,
+    "date": "2026-12-21",
+    "title": "AgentOne 0.7.3 Beta",
+    "changes": [
+      "Reopening AgentOne. AgentOne checks which app is actually in front before deciding whether to request focus. Use ⌘H to hide AgentOne or ⌘M to minimize its window. If you switch away while the window is coming back, the follow-up checks leave your focus alone.",
+      "Recovering a Codex chat. A working connection in another chat no longer clears a reported original-chat disconnect. Finish active work, reload MCP in Codex or restart Codex, then choose Connect Agent → Codex → Check Original Chat. Paste the new test into the affected conversation. The test verifies the connector that replies. Review interrupted work before retrying it.",
+      "Update diagnostics. Local logs now group Sparkle download, extraction and installation events by attempt so it’s easier to investigate an interrupted update."
+    ]
+  },
+  {
+    "version": "0.7.2",
+    "build": 52,
+    "date": "2026-12-21",
+    "title": "AgentOne 0.7.2 Beta",
+    "changes": [
+      "Bring back the window. Open the same installation of AgentOne again to restore its existing window, even after you minimize, hide or close it. Paused agents stay paused.",
+      "Check the right connection. Connect Agent keeps verified connections visible when it also detects an older or unidentified connector. MCP Connections shows which build answered a request. When a connector reports that it must stay on an older build, AgentOne explains how to reconnect.",
+      "Recover the original Codex chat. A new chat can work while the original remains disconnected. Finish active work, reload MCP in Codex, then choose Connect Agent → Codex → Check Original Chat and paste the test into the affected chat. Review any interrupted work before retrying it."
+    ]
+  },
+  {
+    "version": "0.7.1",
+    "build": 51,
+    "date": "2026-12-21",
+    "title": "AgentOne 0.7.1 Beta",
+    "changes": [
+      "Quieter relaunches. Opening the same verified installation twice returns you to the running app without an extra alert. If another copy is already running, you can still choose Show Running App.",
+      "Clearer image import errors. When a registry limits requests, Templates identifies the registry and the download step that returned HTTP 429. Missing images and access restrictions have separate guidance.",
+      "Retry on your terms. After a rate limit or temporary server error, wait before choosing Retry Import. AgentOne keeps the catalog unchanged and waits for you to retry. Retrying Prepare uses the saved image digest even if the original tag has changed."
+    ]
+  },
+  {
+    "version": "0.7.0",
+    "build": 50,
+    "date": "2026-12-21",
+    "title": "AgentOne 0.7.0 Beta",
+    "changes": [
+      "Reuse the same version. AgentOne pins the Linux ARM64 image by digest. Use the info button to copy the exact reference. Preparing the template again keeps that version.",
+      "Keep control of access. You choose what to import. Agents can discover imported templates with computer_templates and request one by ID with computer_connect. Check the image and pairing code on your Mac before approving.",
+      "Keep your results. New computers start offline by default. Save files under /work. Removing an unused template leaves saved work and shared image data in place."
+    ]
+  },
+  {
+    "version": "0.6.11",
+    "build": 49,
+    "date": "2026-12-21",
+    "title": "AgentOne 0.6.11 Beta",
+    "changes": [
+      "See when you can update. Leave Update Postponed open while you finish work. The countdown and number of connections refresh as tests expire and connectors close. When everything is ready, choose Check Again. AgentOne checks once more before installing.",
+      "Recheck the affected Codex chat. Check Original Chat now checks local MCP each time and tracks whether the connector that replied is still open. Another working connection can belong to a different chat. If Codex reports “Transport closed,” finish work, reload MCP in Codex or restart Codex, then paste a new test into the affected conversation.",
+      "Find recovery controls more easily. Recovery has its own row above manual setup. Buttons have more space. When you launch a second copy, Show Running App can bring the identified running copy forward.",
+      "Allow more time for a restart. Eligible connectors launched from 0.6.11 wait longer for the new app to become ready during future upgrades. Existing connectors retain the behavior of the version that launched them."
+    ]
+  },
+  {
+    "version": "0.6.10",
+    "build": 48,
+    "date": "2026-12-21",
+    "title": "AgentOne 0.6.10 Beta",
+    "changes": [
+      "Recheck the affected Codex chat directly. If Codex reports “Transport closed,” finish active work and reload MCP in Codex or restart Codex. Choose Connect Agent → Codex → Check Original Chat and paste the new test into that conversation. You can do this immediately after launch, even if another connector is open. Recover Connection still tests a new chat separately.",
+      "See which check timed out. Connect Agent and VoiceOver distinguish standard, fresh-chat and original-chat checks. MCP Connections records local discovery and the connector’s reply separately. A local check alone cannot confirm a chat.",
+      "Understand what’s blocking an update. The warning identifies a pending test, its remaining time and any open verified connections. Cancel Test cancels only the pending check. Finish work before closing the remaining sessions."
+    ]
+  },
+  {
+    "version": "0.6.9",
+    "build": 47,
+    "date": "2026-12-21",
+    "title": "AgentOne 0.6.9 Beta",
+    "changes": [
+      "Recheck a Codex chat. If Codex reports “Transport closed” during verification, choose Transport Closed in Connect Agent → Codex. Finish work before reloading MCP in Codex or restarting Codex. Choose Check Original Chat to run a local check and copy a new test for the affected conversation. Recover Connection tests a fresh chat separately.",
+      "See which connections are still open. Connect Agent and VoiceOver now show the live connector count alongside the latest test result. If a test times out, existing verified connections stay visible.",
+      "Understand timeouts. MCP Connections shows when a test was due, how late AgentOne detected the expiry and whether a connector had replied with a build problem. The redacted history distinguishes silence from a reported closed transport."
+    ]
+  },
+  {
+    "version": "0.6.8",
+    "build": 46,
+    "date": "2026-12-21",
+    "title": "AgentOne 0.6.8 Beta",
+    "changes": [
+      "Codex recovery — If Codex reports “Transport closed” during a test, choose Transport Closed in Connect Agent → Codex. AgentOne stops that test and shows the next steps for the affected chat. Other verified connections stay open.",
+      "Verification countdown — You can see how long you have to paste a test. An unanswered test expires after five minutes and stops blocking updates. A verified connector that remains open still needs to be disconnected before updating.",
+      "Shared Macs — The app bundle and its executables now have permissions that allow other accounts to open them. We verified the packaged permissions. We’d welcome a second-account launch test."
+    ]
+  },
+  {
+    "version": "0.6.7",
+    "build": 45,
+    "date": "2026-12-21",
+    "title": "AgentOne 0.6.7 Beta",
+    "changes": [
+      "Check Original Chat lets you test the Codex conversation that lost its connection after a fresh chat responds. AgentOne tells you whether the same connector answered both tests. Only you know which chat received each prompt.",
+      "Past test only means a Codex test succeeded previously and no verified Codex connector is currently open. If several connectors are open, AgentOne tracks each one separately when checking whether it can update.",
+      "MCP Connections shows when AgentOne observed a connector exit without a final report and how many calls reached the app. The cause stays unknown when the connector could not report it."
+    ]
+  },
+  {
+    "version": "0.6.6",
+    "build": 44,
+    "date": "2026-12-20",
+    "title": "AgentOne 0.6.6 Beta",
+    "changes": [
+      "Recover Connection helps you test a fresh Codex or ChatGPT Desktop chat after “Transport closed”. AgentOne checks local discovery first, then copies a one-time test. Your client must reply to confirm the connection.",
+      "Fewer stale update blockers. When a client stops listening for replies, AgentOne can release its idle connector even if the client keeps the input pipe open. Verification history stays available.",
+      "Duplicate setup protection. If Codex shows Plugin found, a cached plugin points to this copy of AgentOne. Verify your existing connection before adding a server. The plugin might be inactive."
+    ]
+  },
+  {
+    "version": "0.6.5",
+    "build": 43,
+    "date": "2026-12-20",
+    "title": "AgentOne 0.6.5 Beta",
+    "changes": [
+      "MCP connections. AgentOne keeps requests intact when a client sends them in pieces. It handles slow readers and stops processing queued requests when the reply pipe closes.",
+      "Startup. During an update, AgentOne waits briefly for the previous service to release its lock and for the replacement app to appear. It rechecks the signed replacement before retrying once with Agent Access paused.",
+      "Diagnostics. Test Local MCP results now show the test time in UTC. MCP Connections shows how a connector ended when the connector reported it, and marks older records that lack pause information."
+    ]
+  },
+  {
+    "version": "0.6.4",
+    "build": 42,
+    "date": "2026-12-20",
+    "title": "AgentOne 0.6.4 Beta",
+    "changes": [
+      "Test Local MCP in Connect Agent checks whether AgentOne responds on your Mac. It uses a separate connector and leaves your agent’s verification and computer access unchanged.",
+      "MCP Connections shows how many calls AgentOne received across the connector periods in its recent history. You can see which replies were blocked by paused access.",
+      "Eligible connectors now wait briefly if the new app is in place and the service is still starting. This applies to connectors already running build 42 during a future upgrade."
+    ]
+  },
+  {
+    "version": "0.6.3",
+    "build": 41,
+    "date": "2026-12-20",
+    "title": "AgentOne 0.6.3 Beta",
+    "changes": [
+      "If the app changes during startup, AgentOne can reopen the verified replacement once with Agent Access paused. If it still can’t confirm the app, it stops before accepting work.",
+      "Connect Agent shows Build unknown when it detects a possible connector but can’t verify its build. Select the client and choose Verify Connection.",
+      "Connector messages distinguish when to reopen AgentOne and when to reconnect your client. Keep your existing MCP settings."
+    ]
+  },
+  {
+    "version": "0.6.2",
+    "build": 40,
+    "date": "2026-12-20",
+    "title": "AgentOne 0.6.2 Beta",
+    "changes": [
+      "Waiting for a reply? Open Connect Agent, select the named client and choose Cancel Test if you no longer need the test.",
+      "Already verified? If the connector is still open, the alert names the client you tested and tells you how to close the app or session. For example, finish your work in Claude Desktop and quit it with ⌘Q.",
+      "Several clients open? The alert lists the connections and pending checks together. A previous verification date alone won’t block an update."
+    ]
+  },
+  {
+    "version": "0.6.1",
+    "build": 39,
+    "date": "2026-12-20",
+    "title": "AgentOne 0.6.1 Beta",
+    "changes": [
+      "Immersive View opens a desktop in its own full-screen Mac Space. When you take control and switch Spaces, the agent waits for you to hand the desktop back.",
+      "One-time Mac port access lets you approve one trusted local development service for an offline computer. Review the exact port and choose Allow Once or Deny. Right-click the computer to revoke access. After revocation, the agent can keep working offline and gets instructions for requesting fresh approval.",
+      "Pause and Resume explain why each computer paused. A task that kept working through lock and paused at sleep now records the later event. Resume leaves individually paused computers alone and keeps revoked ports closed.",
+      "Work while locked is optional and off by default. Only eligible offline tasks can continue. System sleep still pauses access.",
+      "Text input waits for the guest to acknowledge typing before taking a follow-up screenshot. AgentOne also warns if it's running from a read-only location."
+    ]
+  },
+  {
+    "version": "0.5.7",
+    "build": 36,
+    "date": "2026-12-20",
+    "title": "AgentOne 0.5.7 Beta",
+    "changes": [
+      "When a connector that failed verification closes, Connect Agent shows the previous failure and invites you to verify again. Another outdated connector can still trigger a warning.",
+      "The copied test asks your assistant to prioritize the client-specific recovery steps if an older connector gives conflicting advice.",
+      "Starting with 0.5.7, checking manually while work is active shows Update postponed and explains what needs to finish."
+    ]
+  },
+  {
+    "version": "0.5.6",
+    "build": 35,
+    "date": "2026-12-20",
+    "title": "AgentOne 0.5.6 Beta",
+    "changes": [
+      "AgentOne can flag an older connector in the sidebar and Connect Agent. For recognized clients, it names the app to restart.",
+      "Failed verification reports Agent Access and gives recovery steps even when access is paused. You can verify without pairing a computer.",
+      "Starting with this release, an idle connector can refresh on its next request after a compatible update at the same path. This applies to new, unpaired connectors used only for simple discovery. A pairing attempt, verification, wait, remote request, or other action leaves that process on its original version. A refresh starts a new metrics period."
+    ]
+  },
+  {
+    "version": "0.5.5",
+    "build": 34,
+    "date": "2026-12-20",
+    "title": "AgentOne 0.5.5 Beta",
+    "changes": [
+      "This beta lets us test AgentOne’s first in-app update from 0.5.4. The app changes are limited to the version and build number. HakoVM is included. The app and disk image are signed by Juggernaut Technologies Inc. and notarized by Apple.",
+      "1. Note your Agent Access setting and check Saved Work. Finish tasks, disconnect active agents and shut down your virtual computers. 2. Confirm AgentOne → Software Update → Include Beta Releases is selected. Choose AgentOne → Check for Updates… and review the offer for 0.5.5. 3. Install when ready. After relaunch, open AgentOne → Software Update and look for 0.5.5 (34). 4. Check that Agent Access, your computers and Saved Work are unchanged. Reconnect your client using its existing MCP command, then try Connect Agent → Verify Connection.",
+      "Open the DMG and drag AgentOne into Applications. For an existing installation, finish work, turn off your virtual computers and quit AgentOne first. Replace the app at its current location to preserve your MCP command. Update remote Macs separately.",
+      "Use trusted clients and synthetic data. If an update stalls or a setting changes, report the issue with your macOS version, agent client, and the last step that worked. Remove private details, codes and tokens.",
+      "The ZIP contains the same app. SHA-256 checksums are attached for both downloads. GitHub’s source archives contain the release site files only."
+    ]
+  },
+  {
+    "version": "0.5.4",
+    "build": 33,
+    "date": "2026-12-20",
+    "title": "AgentOne 0.5.4 Beta",
+    "changes": [
+      "Choose AgentOne → Check for Updates… to see new releases.",
+      "Use AgentOne → Software Update to enable daily checks or switch to stable releases only. You decide when to install.",
+      "If a computer, agent connection or file export is busy, AgentOne postpones installation. Finish the task, disconnect active clients and check again."
+    ]
+  }
+]
